@@ -1,6 +1,6 @@
 # Original Windows record reanalysis (Level B)
 
-Level A reproduces the six published exhibits from the derived data distributed with this repository. Level B starts with the individual recorded experiments. Its Python code, configurations, original source verification fixtures and member inventory are included here. The four original ZIPs are held separately. A reviewer needs authorized access to all four original files to run the full command below.
+Level A reproduces the six published exhibits from the derived data distributed with this repository. Level B starts with the individual recorded experiments. Its Python code, configurations, original source verification fixtures and member inventory are included here. Obtain the four original ZIPs from the author through an authorized private channel. The proposed private draft release is `level-b-v1.0.0`, targeting artifact commit `154d1d047896c582fd2c6124838af21509e955b2`. Its assets have not yet been uploaded. Once staged, collaborators with push access can find the draft in the repository’s [Releases](https://github.com/dovishwisdom/PhantomRange-Evaluation/releases). Reviewers with read-only access should request the originals from the author.
 
 | Cohort | Required filename | File members | Expected SHA-256 of the original ZIP |
 |---|---|---:|---|
@@ -11,7 +11,7 @@ Level A reproduces the six published exhibits from the derived data distributed 
 
 ## Running the reanalysis
 
-Use Python 3.12 from the root of this repository. Place the original files in a separate directory and choose a new output directory outside the repository. This command uses the Python standard library and reads the existing observations.
+Place the four ZIPs in `../original-zips/`, next to the checkout. From that directory, run `sha256sum *.zip` (Windows PowerShell: `Get-FileHash -Algorithm SHA256 *.zip`) and compare the four results with the table above. If you also obtained the release checksum file, use `sha256sum -c SHA256SUMS` there. Return to the repository root and choose a new output directory outside the repository. The command uses the Python 3.12 standard library and reads the existing observations.
 
 ```sh
 python -I -B raw/reanalyze.py --archives ../original-zips --output ../raw-reanalysis
@@ -28,6 +28,6 @@ On Windows PowerShell, substitute `py -3.12` for `python`. Keep both directories
 
 ## Verification status and access
 
-An independent private review ran the complete reanalysis using separately retained copies of all four originals. The review reported successful archive and member integrity checks, byte equality for nine derived CSVs and agreement with both published S1 outputs. The archives were unavailable during standalone packaging. The current candidate was checked for command-line availability, required reference file identity, and the missing-input exit before output creation. Complete reanalysis from a fresh checkout of this candidate requires the four original files.
+The independent private review used separately retained originals. A subsequent run used author-supplied originals and a fresh checkout of `154d1d047896c582fd2c6124838af21509e955b2` with Python 3.12.14. The command exited 0. It verified all four ZIP hashes and CRCs, all 587 file members and 10,992 query/replay rows. The ledger contained 98 completed jobs, five timeouts, one error and one infeasible job. All nine derived CSVs matched `data/` byte for byte. Both S1 outputs matched their published hashes, including the TeX file before line-ending normalization.
 
-No original or sanitized ZIP accompanies this package. The ordinary Windows profile paths identified during independent review may be retained with author permission. Any distribution of the archives requires separate approval and review for additional sensitive information and redistribution rights. Altered copies would require distinct names, checksums, provenance and reproduction checks.
+The private review covered archived metadata and file contents. The author permitted the Windows profile paths in the originals. Public distribution and licensing still require a separate decision. [Release readiness](RELEASE_READINESS.md)
