@@ -41,4 +41,4 @@ The historical publication generator supplies the main table/figure formatting a
 
 ## Level B: analysis of original Windows records
 
-Place the four original ZIPs in `../original-zips/` next to the checkout. Verify them before running the Level B command. Its nine derived CSVs are the packaged observations used for Level A, and its supplementary CSV and TeX are checked against the same S1 references. [Archive access, checksums and command](RAW_REANALYSIS.md)
+From the repository root, run `python -B scripts/verify_manifest.py` to verify the packaged files, including the four ZIPs in `original-zips/`. Then run `python -I -B raw/reanalyze.py --archives original-zips --output ../raw-reanalysis` with a new output directory. Its nine derived CSVs are the packaged observations used for Level A, and its supplementary CSV and TeX are checked against the same S1 references. [Archive access, checksums and command](RAW_REANALYSIS.md)

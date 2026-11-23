@@ -1,6 +1,6 @@
 # Original Windows record reanalysis (Level B)
 
-Level A reproduces the six published exhibits from the derived data distributed with this repository. Level B starts with the individual recorded experiments. Its Python code, configurations, original source verification fixtures and member inventory are included here. Obtain the four original ZIPs from the author through an authorized private channel. The proposed private draft release is `level-b-v1.0.0`, targeting artifact commit `154d1d047896c582fd2c6124838af21509e955b2`. Its assets have not yet been uploaded. Once staged, collaborators with push access can find the draft in the repository’s [Releases](https://github.com/dovishwisdom/PhantomRange-Evaluation/releases). Reviewers with read-only access should request the originals from the author.
+Level A reproduces the six published exhibits from the derived data distributed with this repository. Level B starts with the individual recorded experiments. Its Python code, configurations, original source verification fixtures and member inventory are included here. The checkout includes the four byte-preserved Windows archives and their [SHA-256 checksums](original-zips/SHA256SUMS) in [original-zips/](original-zips/). During manuscript review, authorized readers can obtain them by cloning this private repository.
 
 | Cohort | Required filename | File members | Expected SHA-256 of the original ZIP |
 |---|---|---:|---|
@@ -11,13 +11,13 @@ Level A reproduces the six published exhibits from the derived data distributed 
 
 ## Running the reanalysis
 
-Place the four ZIPs in `../original-zips/`, next to the checkout. From that directory, run `sha256sum *.zip` (Windows PowerShell: `Get-FileHash -Algorithm SHA256 *.zip`) and compare the four results with the table above. If you also obtained the release checksum file, use `sha256sum -c SHA256SUMS` there. Return to the repository root and choose a new output directory outside the repository. The command uses the Python 3.12 standard library and reads the existing observations.
+From the repository root, run `python -B scripts/verify_manifest.py`. For an archive-only check, run `sha256sum -c SHA256SUMS` inside `original-zips/`. On Windows, run `Get-FileHash -Algorithm SHA256 .\original-zips\*.zip` in PowerShell from the repository root and compare the results with the table above. For reanalysis, use Python 3.12 from the repository root and choose a new output directory outside the checkout.
 
 ```sh
-python -I -B raw/reanalyze.py --archives ../original-zips --output ../raw-reanalysis
+python -I -B raw/reanalyze.py --archives original-zips --output ../raw-reanalysis
 ```
 
-On Windows PowerShell, substitute `py -3.12` for `python`. Keep both directories private while checking the evidence. The extracted files, execution logs and derived validation reports can contain machine-identifying metadata.
+On Windows PowerShell, substitute `py -3.12` for `python`. During private review, keep extracted files and local outputs within the authorized review environment. The extracted files, execution logs and derived validation reports can contain machine-identifying metadata.
 
 1. The wrapper verifies the ZIP hashes and CRCs. In the fresh extraction it compares all 587 member names, byte lengths and SHA-256 values with the [archive inventory](raw/archive-inventory.json). Windows separators are normalized for extraction paths.
 2. The audit checks the original and resolved configurations, execution plans, seeds, per-job checkpoints, stdout/stderr logs, query records and recorded regression results. It preserves the outcome of each scheduled job, including the five timeouts, the checkpoint error and the infeasible case.
