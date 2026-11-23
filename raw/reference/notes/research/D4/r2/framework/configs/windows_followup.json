@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "tier": "optional",
+  "budget_seconds": 240,
+  "default_timeout_seconds": 20,
+  "rss_poll_seconds": 0.02,
+  "limits": {
+    "max_records": 16,
+    "max_endpoint_choices": 65536,
+    "cycle_max_records": 256,
+    "max_cycle_family": 4096,
+    "max_bound_records": 512
+  },
+  "cohort_note": "D4 r2 separate portability/instrumentation cohort. Same selected Core inputs/seeds; never replaces original 66 Core observations. All jobs retain 30-second limits.",
+  "cases": [
+    {
+      "id": "nonpower8",
+      "sampler": "conditional",
+      "backend": "logical",
+      "dataset": {
+        "source": "synthetic",
+        "histogram": [
+          2,
+          2,
+          0,
+          2,
+          2
+        ],
+        "atom_width": 100,
+        "payload_bytes": 16,
+        "max_records": 20000
+      },
+      "pad_bytes": 128,
+      "queries": {
+        "count": 32,
+        "widths": [
+          1,
+          5,
+          50
+        ],
+        "mode": "mixed"
+      },
+      "query_repetitions": 2,
+      "disclosure_counts": [
+        0,
+        1,
+        2
+      ],
+      "prior": {
+        "weighted": true
+      },
+      "replicates": [
+        {
+          "id": "r13",
+          "data_seed": 20261013,
+          "mirror_seed": 30261013,
+          "query_seed": 40261013,
+          "handle_seed": 50261013,
+          "disclosure_seed": 60261013
+        }
+      ],
+      "measurements": [
+        "timing"
+      ],
+      "timeout_seconds": 30
+    },
+    {
+      "id": "conditional128",
+      "sampler": "conditional",
+      "backend": "logical",
+      "dataset": {
+        "source": "synthetic",
+        "histogram": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "atom_width": 100,
+        "payload_bytes": 16,
+        "max_records": 20000
+      },
+      "pad_bytes": 128,
+      "queries": {
+        "count": 32,
+        "widths": [
+          1,
+          64,
+          640
+        ],
+        "mode": "mixed"
+      },
+      "query_repetitions": 2,
+      "disclosure_counts": [
+        0,
+        1,
+        2
+      ],
+      "prior": {
+        "weighted": true
+      },
+      "replicates": [
+        {
+          "id": "r11",
+          "data_seed": 20261011,
+          "mirror_seed": 30261011,
+          "query_seed": 40261011,
+          "handle_seed": 50261011,
+          "disclosure_seed": 60261011
+        },
+        {
+          "id": "r12",
+          "data_seed": 20261012,
+          "mirror_seed": 30261012,
+          "query_seed": 40261012,
+          "handle_seed": 50261012,
+          "disclosure_seed": 60261012
+        },
+        {
+          "id": "r13",
+          "data_seed": 20261013,
+          "mirror_seed": 30261013,
+          "query_seed": 40261013,
+          "handle_seed": 50261013,
+          "disclosure_seed": 60261013
+        }
+      ],
+      "measurements": [
+        "timing",
+        "rss"
+      ],
+      "timeout_seconds": 30
+    }
+  ]
+}

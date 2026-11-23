@@ -1,0 +1,30 @@
+{
+  "platform": "Linux",
+  "python": "3.12.14",
+  "matplotlib": "3.10.8",
+  "numpy": "2.3.5",
+  "pillow": "12.3.0",
+  "query_rows": 10992,
+  "statuses": {
+    "ok": 98,
+    "timeout": 5,
+    "infeasible": 1,
+    "error": 1
+  },
+  "figure_points": 75,
+  "output_sha256": {
+    "figures/d4-setup-r4.png": "52186c40816c65856688aed8ecdef9be1da577871381fb461f69e697d6b420a1",
+    "figures/setup-points.csv": "ad2ccaacf7adb3420db47aa8686004abd2e5b14a73dc02796293b50081769fa3",
+    "tables/d4-protocol-r4.tex": "65694fe103f9126447e43e00634609e4f57073537cc64f0a1f0e483af89b6a0f",
+    "tables/d4-query-r4.tex": "1920944f0ffdbc3138f576f483ec42a81b071beaece6029355ed324e70b96e22",
+    "tables/d4-storage-r4.tex": "f22f7f31881de50f0e9de0a5c18774d896cbbe716546975f2bd8ba6b941fb329",
+    "tables/d4-uncertainty-r4.tex": "54712b1d0da99eab6d5defcd5e47ff3b06122edc09e3bfb7c2e853fdf08f7f51",
+    "tables/encrypted-storage.csv": "5011f1df6ff147be9b349ced862a62df5454f611f53c9ff70f7ddf02744256d7",
+    "tables/local-query.csv": "5c1fd34f15c0fcd9090374e8b839a686e0d5b76a6b6fe4a9ecb1383792991534",
+    "tables/protocol.csv": "aaa4f4055bdf7bbaf6096fb98924a0f86e022a6dfdc366dbc6c2258c0506c5e7",
+    "tables/uncertainty.csv": "ee5e390c60f4d9d381f121200bace6f4adbd53fb7942ffa22416531648835223",
+    "supplementary/query-seed-means.csv": "b48a71ca2b353dafd74f8bb850f4bffc36e046f5addc3b4c667df2b21e88981e",
+    "supplementary/query-seed-means.tex": "0bd191027b0a271175c3e6d5433e9ec9b5efb447f03f085adfdc39eaf07e5d91"
+  },
+  "exit_code": 0
+}

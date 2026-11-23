@@ -1,0 +1,4 @@
+# Preserve the original evidence bytes on Windows and Unix.
+* -text
+# The original status export uses CRLF records.
+data/integrity-job-status.csv whitespace=trailing-space,space-before-tab,cr-at-eol
