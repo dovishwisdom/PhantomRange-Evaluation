@@ -41,4 +41,4 @@ The historical publication generator supplies the main table/figure formatting a
 
 ## Level B: analysis of original Windows records
 
-See [Raw reanalysis](RAW_REANALYSIS.md) for archive identities, availability, the audit commands and the validation that depends on the original ZIPs.
+Place the four original ZIPs in `../original-zips/` next to the checkout. Verify them before running the Level B command. Its nine derived CSVs are the packaged observations used for Level A, and its supplementary CSV and TeX are checked against the same S1 references. [Archive access, checksums and command](RAW_REANALYSIS.md)
