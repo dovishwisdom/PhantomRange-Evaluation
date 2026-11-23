@@ -1,0 +1,531 @@
+{
+  "status": "PASS — bounded exact verification; not a general proof or deployment benchmark",
+  "environment": {
+    "python": "3.12.14",
+    "implementation": "CPython",
+    "system": "Linux",
+    "machine": "x86_64"
+  },
+  "command": "python3 -B notes/research/D1/r1/verify_samplers.py --output-dir notes/research/D1/r1",
+  "limits": {
+    "residual_atoms_inclusive": [
+      0,
+      4
+    ],
+    "residual_R_inclusive": [
+      0,
+      6
+    ],
+    "full_histogram_atoms_inclusive": [
+      1,
+      4
+    ],
+    "full_histogram_N_inclusive": [
+      1,
+      7
+    ],
+    "fisher_yates_N_inclusive": [
+      1,
+      6
+    ],
+    "randbelow_bounds_inclusive": [
+      2,
+      64
+    ]
+  },
+  "residual_checks": {
+    "states": 13678,
+    "explicit_assignment_checks": 439666,
+    "zero_count_states": 4042,
+    "methods": [
+      "rook formula",
+      "independent recurrence",
+      "explicit multiset sequences"
+    ],
+    "residual_Hall_equivalence": true
+  },
+  "conditional_checks": {
+    "histograms_examined": 490,
+    "feasible_histograms": 161,
+    "infeasible_histograms_rejected": 329,
+    "complete_mirror_leaves": 1491,
+    "boundary_equality_histograms": 79,
+    "histograms_with_zero_atoms": 107,
+    "all_leaf_probabilities_exactly_inverse_count": true,
+    "record_order_note": "All histogram cases use canonical real-record order; arbitrary orders follow the general labeled-record proof, not this finite check."
+  },
+  "shuffle_checks": {
+    "distinct_labeled_choice_paths": 873,
+    "histogram_cases": 325,
+    "feasible_histogram_cases": 115,
+    "every_multiset_assignment_preimages_equal_product_factorials": true,
+    "accepted_one_trial_law_exactly_uniform": true
+  },
+  "actual_conditional_implementation_oracle_laws": [
+    {
+      "alpha": [
+        0,
+        1
+      ],
+      "atom_count": 2,
+      "outputs": 1,
+      "every_output_probability": "1",
+      "adaptive_draw_nodes": 2
+    },
+    {
+      "alpha": [
+        0,
+        1,
+        2
+      ],
+      "atom_count": 3,
+      "outputs": 2,
+      "every_output_probability": "1/2",
+      "adaptive_draw_nodes": 5
+    },
+    {
+      "alpha": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "atom_count": 4,
+      "outputs": 9,
+      "every_output_probability": "1/9",
+      "adaptive_draw_nodes": 76
+    },
+    {
+      "alpha": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "atom_count": 3,
+      "outputs": 2,
+      "every_output_probability": "1/2",
+      "adaptive_draw_nodes": 7
+    },
+    {
+      "alpha": [
+        1,
+        3,
+        1,
+        2
+      ],
+      "atom_count": 5,
+      "outputs": 2,
+      "every_output_probability": "1/2",
+      "adaptive_draw_nodes": 7
+    }
+  ],
+  "bit_oracle_checks": {
+    "bounds_checked": 63,
+    "rejected_blocks_before_acceptance": 2,
+    "bound_one_consumes_no_bits": true,
+    "power_of_two_has_no_rejection": true
+  },
+  "seeded_execution_smoke_tests_not_uniformity_tests": [
+    {
+      "sampler": "sample_conditional",
+      "seed": 20261026,
+      "alpha": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2
+      ],
+      "atom_count": 3,
+      "mirror": [
+        1,
+        2,
+        2,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "sampler": "sample_conditional",
+      "seed": 20261027,
+      "alpha": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "atom_count": 2,
+      "mirror": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sampler": "sample_conditional",
+      "seed": 20261028,
+      "alpha": [
+        1,
+        4,
+        1,
+        3,
+        4,
+        3
+      ],
+      "atom_count": 6,
+      "mirror": [
+        4,
+        3,
+        4,
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "sampler": "sample_conditional",
+      "seed": 20261029,
+      "alpha": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "atom_count": 8,
+      "mirror": [
+        5,
+        7,
+        1,
+        4,
+        3,
+        2,
+        0,
+        6
+      ]
+    },
+    {
+      "sampler": "sample_rejection",
+      "seed": 20261026,
+      "alpha": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2
+      ],
+      "atom_count": 3,
+      "mirror": [
+        1,
+        2,
+        0,
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "sampler": "sample_rejection",
+      "seed": 20261027,
+      "alpha": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "atom_count": 2,
+      "mirror": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sampler": "sample_rejection",
+      "seed": 20261028,
+      "alpha": [
+        1,
+        4,
+        1,
+        3,
+        4,
+        3
+      ],
+      "atom_count": 6,
+      "mirror": [
+        3,
+        3,
+        4,
+        1,
+        1,
+        4
+      ]
+    },
+    {
+      "sampler": "sample_rejection",
+      "seed": 20261029,
+      "alpha": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "atom_count": 8,
+      "mirror": [
+        7,
+        0,
+        6,
+        5,
+        2,
+        1,
+        3,
+        4
+      ]
+    }
+  ],
+  "exact_acceptance_examples": [
+    {
+      "histogram": [
+        1,
+        1
+      ],
+      "N": 2,
+      "valid_mirrors": 1,
+      "multiset_assignments": 2,
+      "acceptance_probability": "1/2",
+      "expected_attempts": "2",
+      "expected_forbidden_matches": "1"
+    },
+    {
+      "histogram": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "N": 4,
+      "valid_mirrors": 9,
+      "multiset_assignments": 24,
+      "acceptance_probability": "3/8",
+      "expected_attempts": "8/3",
+      "expected_forbidden_matches": "1"
+    },
+    {
+      "histogram": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "N": 8,
+      "valid_mirrors": 14833,
+      "multiset_assignments": 40320,
+      "acceptance_probability": "2119/5760",
+      "expected_attempts": "5760/2119",
+      "expected_forbidden_matches": "1"
+    },
+    {
+      "histogram": [
+        2,
+        2
+      ],
+      "N": 4,
+      "valid_mirrors": 1,
+      "multiset_assignments": 6,
+      "acceptance_probability": "1/6",
+      "expected_attempts": "6",
+      "expected_forbidden_matches": "2"
+    },
+    {
+      "histogram": [
+        2,
+        2,
+        2
+      ],
+      "N": 6,
+      "valid_mirrors": 10,
+      "multiset_assignments": 90,
+      "acceptance_probability": "1/9",
+      "expected_attempts": "9",
+      "expected_forbidden_matches": "2"
+    },
+    {
+      "histogram": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "N": 8,
+      "valid_mirrors": 297,
+      "multiset_assignments": 2520,
+      "acceptance_probability": "33/280",
+      "expected_attempts": "280/33",
+      "expected_forbidden_matches": "2"
+    },
+    {
+      "histogram": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "N": 16,
+      "valid_mirrors": 10351036465,
+      "multiset_assignments": 81729648000,
+      "acceptance_probability": "26885809/212284800",
+      "expected_attempts": "212284800/26885809",
+      "expected_forbidden_matches": "2"
+    },
+    {
+      "histogram": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "N": 32,
+      "valid_mirrors": 526149167104704966948064477665,
+      "multiset_assignments": 4015057936610313875842560000000,
+      "acceptance_probability": "508356683192951658887018819/3879283030541366063616000000",
+      "expected_attempts": "3879283030541366063616000000/508356683192951658887018819",
+      "expected_forbidden_matches": "2"
+    },
+    {
+      "histogram": [
+        3,
+        3
+      ],
+      "N": 6,
+      "valid_mirrors": 1,
+      "multiset_assignments": 20,
+      "acceptance_probability": "1/20",
+      "expected_attempts": "20",
+      "expected_forbidden_matches": "3"
+    },
+    {
+      "histogram": [
+        5,
+        5
+      ],
+      "N": 10,
+      "valid_mirrors": 1,
+      "multiset_assignments": 252,
+      "acceptance_probability": "1/252",
+      "expected_attempts": "252",
+      "expected_forbidden_matches": "5"
+    },
+    {
+      "histogram": [
+        10,
+        10
+      ],
+      "N": 20,
+      "valid_mirrors": 1,
+      "multiset_assignments": 184756,
+      "acceptance_probability": "1/184756",
+      "expected_attempts": "184756",
+      "expected_forbidden_matches": "10"
+    },
+    {
+      "histogram": [
+        20,
+        20
+      ],
+      "N": 40,
+      "valid_mirrors": 1,
+      "multiset_assignments": 137846528820,
+      "acceptance_probability": "1/137846528820",
+      "expected_attempts": "137846528820",
+      "expected_forbidden_matches": "20"
+    },
+    {
+      "histogram": [
+        3,
+        2,
+        1
+      ],
+      "N": 6,
+      "valid_mirrors": 3,
+      "multiset_assignments": 60,
+      "acceptance_probability": "1/20",
+      "expected_attempts": "20",
+      "expected_forbidden_matches": "7/3"
+    },
+    {
+      "histogram": [
+        4,
+        2,
+        2
+      ],
+      "N": 8,
+      "valid_mirrors": 6,
+      "multiset_assignments": 420,
+      "acceptance_probability": "1/70",
+      "expected_attempts": "70",
+      "expected_forbidden_matches": "3"
+    },
+    {
+      "histogram": [
+        0,
+        2,
+        0,
+        2
+      ],
+      "N": 4,
+      "valid_mirrors": 1,
+      "multiset_assignments": 6,
+      "acceptance_probability": "1/6",
+      "expected_attempts": "6",
+      "expected_forbidden_matches": "2"
+    }
+  ],
+  "excluded_claims": [
+    "No timings or deployment performance measurements",
+    "No empirical median-attempt claim",
+    "No Poisson approximation asserted exact",
+    "No mathematical proof inferred solely from these tests",
+    "No D2/full-view security, D3 uncertainty bound, or D4 evaluation result"
+  ]
+}

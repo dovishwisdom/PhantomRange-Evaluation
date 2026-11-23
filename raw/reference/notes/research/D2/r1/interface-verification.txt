@@ -1,0 +1,71 @@
+PROPOSED D2 r1 — NOT APPLIED
+PASS: exact finite structural checks; not a general or cryptographic proof.
+{
+  "status": "PASS — finite structural checks only",
+  "proposal_status": "PROPOSED — NOT APPLIED",
+  "environment": {
+    "python": "3.12.14",
+    "implementation": "CPython",
+    "system": "Linux"
+  },
+  "command": "python3 -B notes/research/D2/r1/verify_interface.py --output-dir notes/research/D2/r1",
+  "limits": {
+    "atoms_inclusive": [
+      1,
+      4
+    ],
+    "records_inclusive": [
+      1,
+      4
+    ],
+    "padding_bit_lengths_inclusive": [
+      1,
+      12
+    ]
+  },
+  "counts": {
+    "tree_sizes": 4,
+    "interval_covers": 24,
+    "real_assignments": 494,
+    "valid_ordered_real_mirror_pairs": 716,
+    "distinct_families": 230,
+    "repeated_family_comparisons": 486,
+    "query_transcripts": 7388,
+    "empty_posting_list_occurrences": 480,
+    "padding_round_trips": 1048,
+    "malformed_padding_rejections": 7142
+  },
+  "A3_alias_example": {
+    "histogram": [
+      1,
+      1,
+      1
+    ],
+    "distinct_node_pointers": 9,
+    "merged_atomset_pointers": 8,
+    "alias_nodes": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "singleton_cover": [
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  "scope": [
+    "Logical map and ordered query/fetch reconstruction from public tree, H, F, and Q",
+    "Fixed-width injective node labels; placeholder-only nodes omitted",
+    "Same-family decomposition invariance and logical occurrence bounds",
+    "Exact length-prefix padding injectivity, inversion, and rejection of invalid encodings",
+    "No EMM implementation, encryption test, runtime benchmark, or cryptographic proof",
+    "No test of real handle randomness, adaptive security, or posterior guarantees"
+  ]
+}

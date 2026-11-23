@@ -1,0 +1,2604 @@
+D3 r1 — PROPOSED, NOT APPLIED
+PASS: independent exact finite enumeration; not a general theorem proof.
+{
+  "status": "PASS — finite exact checks, not a general proof",
+  "proposal_status": "D3 r1 — PROPOSED, NOT APPLIED",
+  "command": "python3 -B notes/research/D3/r1/verify_bounds.py --output-dir notes/research/D3/r1",
+  "environment": {
+    "python": "3.12.14",
+    "implementation": "CPython",
+    "system": "Linux"
+  },
+  "configuration": {
+    "active_atom_counts_inclusive": [
+      2,
+      5
+    ],
+    "record_counts_inclusive": [
+      2,
+      8
+    ],
+    "graph_type": "loopless multigraph; all active degrees positive and even",
+    "parallel_edges": "Every occurrence is a distinct record; no quotient of endpoint choices",
+    "graph_generation": "Every multiplicity vector on unordered pairs of labeled atoms; one canonical record-label order",
+    "exact_count_method": "Enumerate all 2^N labeled endpoint assignments; retain histogram n",
+    "numeric_arithmetic": "arbitrary-precision integers and Fraction; no floating point",
+    "random_seed": null,
+    "randomized_steps": false
+  },
+  "totals_scope": "Exhaustive sweep only; primary orientation enumeration, excluding component recounts and the additional explicit/family checks below",
+  "totals": {
+    "component_bound_equalities": 189,
+    "component_factor_degree_equalities": 30,
+    "component_integer_bound_equalities": 428,
+    "consistent_assignments_counted": 19842,
+    "cycle_components_checked": 4744,
+    "cycle_reversal_assignments_checked": 13654,
+    "direct_endpoint_choices_checked": 325004,
+    "edge_multiplicity_vectors_examined": 46911,
+    "even_positive_degree_multigraphs": 1621,
+    "histogram_integer_bound_equalities": 300,
+    "max_load_equalities": 146
+  },
+  "graph_counts_by_atoms_records": [
+    {
+      "atoms": 2,
+      "records": 2,
+      "graphs": 1
+    },
+    {
+      "atoms": 2,
+      "records": 4,
+      "graphs": 1
+    },
+    {
+      "atoms": 2,
+      "records": 6,
+      "graphs": 1
+    },
+    {
+      "atoms": 2,
+      "records": 8,
+      "graphs": 1
+    },
+    {
+      "atoms": 3,
+      "records": 3,
+      "graphs": 1
+    },
+    {
+      "atoms": 3,
+      "records": 4,
+      "graphs": 3
+    },
+    {
+      "atoms": 3,
+      "records": 5,
+      "graphs": 3
+    },
+    {
+      "atoms": 3,
+      "records": 6,
+      "graphs": 7
+    },
+    {
+      "atoms": 3,
+      "records": 7,
+      "graphs": 6
+    },
+    {
+      "atoms": 3,
+      "records": 8,
+      "graphs": 12
+    },
+    {
+      "atoms": 4,
+      "records": 4,
+      "graphs": 6
+    },
+    {
+      "atoms": 4,
+      "records": 5,
+      "graphs": 12
+    },
+    {
+      "atoms": 4,
+      "records": 6,
+      "graphs": 40
+    },
+    {
+      "atoms": 4,
+      "records": 7,
+      "graphs": 60
+    },
+    {
+      "atoms": 4,
+      "records": 8,
+      "graphs": 135
+    },
+    {
+      "atoms": 5,
+      "records": 5,
+      "graphs": 22
+    },
+    {
+      "atoms": 5,
+      "records": 6,
+      "graphs": 105
+    },
+    {
+      "atoms": 5,
+      "records": 7,
+      "graphs": 320
+    },
+    {
+      "atoms": 5,
+      "records": 8,
+      "graphs": 885
+    }
+  ],
+  "minimum_counts_by_histogram": [
+    {
+      "histogram_sorted": [
+        1,
+        1
+      ],
+      "records": 2,
+      "minimum_exact_count_in_enumerated_graphs": 2,
+      "max_load_bound": 2,
+      "degree_product_bound": {
+        "numerator": 1,
+        "denominator": 1
+      },
+      "incidence_permanent_bound": {
+        "numerator": 2,
+        "denominator": 1
+      },
+      "histogram_integer_bound": 2,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        1,
+        1
+      ]
+    },
+    {
+      "histogram_sorted": [
+        1,
+        1,
+        1
+      ],
+      "records": 3,
+      "minimum_exact_count_in_enumerated_graphs": 2,
+      "max_load_bound": 2,
+      "degree_product_bound": {
+        "numerator": 1,
+        "denominator": 1
+      },
+      "incidence_permanent_bound": {
+        "numerator": 16,
+        "denominator": 9
+      },
+      "histogram_integer_bound": 2,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "histogram_sorted": [
+        2,
+        2
+      ],
+      "records": 4,
+      "minimum_exact_count_in_enumerated_graphs": 6,
+      "max_load_bound": 4,
+      "degree_product_bound": {
+        "numerator": 9,
+        "denominator": 4
+      },
+      "incidence_permanent_bound": {
+        "numerator": 6,
+        "denominator": 1
+      },
+      "histogram_integer_bound": 6,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        2,
+        2
+      ]
+    },
+    {
+      "histogram_sorted": [
+        2,
+        1,
+        1
+      ],
+      "records": 4,
+      "minimum_exact_count_in_enumerated_graphs": 4,
+      "max_load_bound": 4,
+      "degree_product_bound": {
+        "numerator": 3,
+        "denominator": 2
+      },
+      "incidence_permanent_bound": {
+        "numerator": 3,
+        "denominator": 1
+      },
+      "histogram_integer_bound": 4,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "histogram_sorted": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "records": 4,
+      "minimum_exact_count_in_enumerated_graphs": 2,
+      "max_load_bound": 2,
+      "degree_product_bound": {
+        "numerator": 1,
+        "denominator": 1
+      },
+      "incidence_permanent_bound": {
+        "numerator": 3,
+        "denominator": 2
+      },
+      "histogram_integer_bound": 2,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "histogram_sorted": [
+        2,
+        2,
+        1
+      ],
+      "records": 5,
+      "minimum_exact_count_in_enumerated_graphs": 6,
+      "max_load_bound": 4,
+      "degree_product_bound": {
+        "numerator": 9,
+        "denominator": 4
+      },
+      "incidence_permanent_bound": {
+        "numerator": 3072,
+        "denominator": 625
+      },
+      "histogram_integer_bound": 6,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "histogram_sorted": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "records": 5,
+      "minimum_exact_count_in_enumerated_graphs": 4,
+      "max_load_bound": 4,
+      "degree_product_bound": {
+        "numerator": 3,
+        "denominator": 2
+      },
+      "incidence_permanent_bound": {
+        "numerator": 1536,
+        "denominator": 625
+      },
+      "histogram_integer_bound": 4,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        2,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "histogram_sorted": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "records": 5,
+      "minimum_exact_count_in_enumerated_graphs": 2,
+      "max_load_bound": 2,
+      "degree_product_bound": {
+        "numerator": 1,
+        "denominator": 1
+      },
+      "incidence_permanent_bound": {
+        "numerator": 768,
+        "denominator": 625
+      },
+      "histogram_integer_bound": 2,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "histogram_sorted": [
+        3,
+        3
+      ],
+      "records": 6,
+      "minimum_exact_count_in_enumerated_graphs": 20,
+      "max_load_bound": 8,
+      "degree_product_bound": {
+        "numerator": 25,
+        "denominator": 4
+      },
+      "incidence_permanent_bound": {
+        "numerator": 20,
+        "denominator": 1
+      },
+      "histogram_integer_bound": 20,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        3,
+        3
+      ]
+    },
+    {
+      "histogram_sorted": [
+        2,
+        2,
+        2
+      ],
+      "records": 6,
+      "minimum_exact_count_in_enumerated_graphs": 10,
+      "max_load_bound": 4,
+      "degree_product_bound": {
+        "numerator": 27,
+        "denominator": 8
+      },
+      "incidence_permanent_bound": {
+        "numerator": 640,
+        "denominator": 81
+      },
+      "histogram_integer_bound": 8,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "histogram_sorted": [
+        3,
+        2,
+        1
+      ],
+      "records": 6,
+      "minimum_exact_count_in_enumerated_graphs": 12,
+      "max_load_bound": 8,
+      "degree_product_bound": {
+        "numerator": 15,
+        "denominator": 4
+      },
+      "incidence_permanent_bound": {
+        "numerator": 80,
+        "denominator": 9
+      },
+      "histogram_integer_bound": 10,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "histogram_sorted": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "records": 6,
+      "minimum_exact_count_in_enumerated_graphs": 6,
+      "max_load_bound": 4,
+      "degree_product_bound": {
+        "numerator": 9,
+        "denominator": 4
+      },
+      "incidence_permanent_bound": {
+        "numerator": 320,
+        "denominator": 81
+      },
+      "histogram_integer_bound": 6,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "histogram_sorted": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "records": 6,
+      "minimum_exact_count_in_enumerated_graphs": 8,
+      "max_load_bound": 8,
+      "degree_product_bound": {
+        "numerator": 5,
+        "denominator": 2
+      },
+      "incidence_permanent_bound": {
+        "numerator": 40,
+        "denominator": 9
+      },
+      "histogram_integer_bound": 8,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        3,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "histogram_sorted": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "records": 6,
+      "minimum_exact_count_in_enumerated_graphs": 4,
+      "max_load_bound": 4,
+      "degree_product_bound": {
+        "numerator": 3,
+        "denominator": 2
+      },
+      "incidence_permanent_bound": {
+        "numerator": 160,
+        "denominator": 81
+      },
+      "histogram_integer_bound": 4,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "histogram_sorted": [
+        3,
+        2,
+        2
+      ],
+      "records": 7,
+      "minimum_exact_count_in_enumerated_graphs": 18,
+      "max_load_bound": 8,
+      "degree_product_bound": {
+        "numerator": 45,
+        "denominator": 8
+      },
+      "incidence_permanent_bound": {
+        "numerator": 1658880,
+        "denominator": 117649
+      },
+      "histogram_integer_bound": 16,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "histogram_sorted": [
+        3,
+        3,
+        1
+      ],
+      "records": 7,
+      "minimum_exact_count_in_enumerated_graphs": 20,
+      "max_load_bound": 8,
+      "degree_product_bound": {
+        "numerator": 25,
+        "denominator": 4
+      },
+      "incidence_permanent_bound": {
+        "numerator": 1866240,
+        "denominator": 117649
+      },
+      "histogram_integer_bound": 16,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "histogram_sorted": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "records": 7,
+      "minimum_exact_count_in_enumerated_graphs": 10,
+      "max_load_bound": 4,
+      "degree_product_bound": {
+        "numerator": 27,
+        "denominator": 8
+      },
+      "incidence_permanent_bound": {
+        "numerator": 737280,
+        "denominator": 117649
+      },
+      "histogram_integer_bound": 8,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        2,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "histogram_sorted": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "records": 7,
+      "minimum_exact_count_in_enumerated_graphs": 12,
+      "max_load_bound": 8,
+      "degree_product_bound": {
+        "numerator": 15,
+        "denominator": 4
+      },
+      "incidence_permanent_bound": {
+        "numerator": 829440,
+        "denominator": 117649
+      },
+      "histogram_integer_bound": 8,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        3,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "histogram_sorted": [
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "records": 7,
+      "minimum_exact_count_in_enumerated_graphs": 6,
+      "max_load_bound": 4,
+      "degree_product_bound": {
+        "numerator": 9,
+        "denominator": 4
+      },
+      "incidence_permanent_bound": {
+        "numerator": 368640,
+        "denominator": 117649
+      },
+      "histogram_integer_bound": 6,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        2,
+        2,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "histogram_sorted": [
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "records": 7,
+      "minimum_exact_count_in_enumerated_graphs": 8,
+      "max_load_bound": 8,
+      "degree_product_bound": {
+        "numerator": 5,
+        "denominator": 2
+      },
+      "incidence_permanent_bound": {
+        "numerator": 414720,
+        "denominator": 117649
+      },
+      "histogram_integer_bound": 8,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        3,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "histogram_sorted": [
+        4,
+        4
+      ],
+      "records": 8,
+      "minimum_exact_count_in_enumerated_graphs": 70,
+      "max_load_bound": 16,
+      "degree_product_bound": {
+        "numerator": 1225,
+        "denominator": 64
+      },
+      "incidence_permanent_bound": {
+        "numerator": 70,
+        "denominator": 1
+      },
+      "histogram_integer_bound": 70,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        4,
+        4
+      ]
+    },
+    {
+      "histogram_sorted": [
+        3,
+        3,
+        2
+      ],
+      "records": 8,
+      "minimum_exact_count_in_enumerated_graphs": 32,
+      "max_load_bound": 8,
+      "degree_product_bound": {
+        "numerator": 75,
+        "denominator": 8
+      },
+      "incidence_permanent_bound": {
+        "numerator": 25515,
+        "denominator": 1024
+      },
+      "histogram_integer_bound": 26,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "histogram_sorted": [
+        4,
+        2,
+        2
+      ],
+      "records": 8,
+      "minimum_exact_count_in_enumerated_graphs": 36,
+      "max_load_bound": 16,
+      "degree_product_bound": {
+        "numerator": 315,
+        "denominator": 32
+      },
+      "incidence_permanent_bound": {
+        "numerator": 105,
+        "denominator": 4
+      },
+      "histogram_integer_bound": 28,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        4,
+        2,
+        2
+      ]
+    },
+    {
+      "histogram_sorted": [
+        4,
+        3,
+        1
+      ],
+      "records": 8,
+      "minimum_exact_count_in_enumerated_graphs": 40,
+      "max_load_bound": 16,
+      "degree_product_bound": {
+        "numerator": 175,
+        "denominator": 16
+      },
+      "incidence_permanent_bound": {
+        "numerator": 945,
+        "denominator": 32
+      },
+      "histogram_integer_bound": 30,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        4,
+        3,
+        1
+      ]
+    },
+    {
+      "histogram_sorted": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "records": 8,
+      "minimum_exact_count_in_enumerated_graphs": 16,
+      "max_load_bound": 4,
+      "degree_product_bound": {
+        "numerator": 81,
+        "denominator": 16
+      },
+      "incidence_permanent_bound": {
+        "numerator": 315,
+        "denominator": 32
+      },
+      "histogram_integer_bound": 12,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "histogram_sorted": [
+        3,
+        2,
+        2,
+        1
+      ],
+      "records": 8,
+      "minimum_exact_count_in_enumerated_graphs": 18,
+      "max_load_bound": 8,
+      "degree_product_bound": {
+        "numerator": 45,
+        "denominator": 8
+      },
+      "incidence_permanent_bound": {
+        "numerator": 2835,
+        "denominator": 256
+      },
+      "histogram_integer_bound": 12,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        3,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "histogram_sorted": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "records": 8,
+      "minimum_exact_count_in_enumerated_graphs": 20,
+      "max_load_bound": 8,
+      "degree_product_bound": {
+        "numerator": 25,
+        "denominator": 4
+      },
+      "incidence_permanent_bound": {
+        "numerator": 25515,
+        "denominator": 2048
+      },
+      "histogram_integer_bound": 14,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        3,
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "histogram_sorted": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "records": 8,
+      "minimum_exact_count_in_enumerated_graphs": 24,
+      "max_load_bound": 16,
+      "degree_product_bound": {
+        "numerator": 105,
+        "denominator": 16
+      },
+      "incidence_permanent_bound": {
+        "numerator": 105,
+        "denominator": 8
+      },
+      "histogram_integer_bound": 16,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        4,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "histogram_sorted": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "records": 8,
+      "minimum_exact_count_in_enumerated_graphs": 10,
+      "max_load_bound": 4,
+      "degree_product_bound": {
+        "numerator": 27,
+        "denominator": 8
+      },
+      "incidence_permanent_bound": {
+        "numerator": 315,
+        "denominator": 64
+      },
+      "histogram_integer_bound": 8,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "histogram_sorted": [
+        3,
+        2,
+        1,
+        1,
+        1
+      ],
+      "records": 8,
+      "minimum_exact_count_in_enumerated_graphs": 12,
+      "max_load_bound": 8,
+      "degree_product_bound": {
+        "numerator": 15,
+        "denominator": 4
+      },
+      "incidence_permanent_bound": {
+        "numerator": 2835,
+        "denominator": 512
+      },
+      "histogram_integer_bound": 8,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        3,
+        2,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "histogram_sorted": [
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "records": 8,
+      "minimum_exact_count_in_enumerated_graphs": 16,
+      "max_load_bound": 16,
+      "degree_product_bound": {
+        "numerator": 35,
+        "denominator": 8
+      },
+      "incidence_permanent_bound": {
+        "numerator": 105,
+        "denominator": 16
+      },
+      "histogram_integer_bound": 16,
+      "witness_record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "witness_histogram_in_atom_order": [
+        4,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "explicit_examples": {
+    "eight_record_double_four_cycle": {
+      "atoms": 4,
+      "records": 8,
+      "histogram": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "consistent_assignments": 18,
+      "uniform_guess_probability": {
+        "numerator": 1,
+        "denominator": 18
+      },
+      "histogram_guess_upper_bound": {
+        "numerator": 1,
+        "denominator": 12
+      },
+      "cycle_witness_guess_upper_bound": {
+        "numerator": 1,
+        "denominator": 16
+      },
+      "max_load_exponent": 2,
+      "max_load_bound": 4,
+      "component_max_exponent": 2,
+      "component_max_bound": 4,
+      "degree_product_bound": {
+        "numerator": 81,
+        "denominator": 16
+      },
+      "component_factor_degree_bound": {
+        "numerator": 81,
+        "denominator": 8
+      },
+      "incidence_permanent_bound": {
+        "numerator": 315,
+        "denominator": 32
+      },
+      "histogram_integer_bound": 12,
+      "component_integer_product_bound": 12,
+      "components_with_edges": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "base_orientation_mask": 212,
+      "cycle_record_indices_zero_based": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "cycle_reversal_family_size": 16,
+      "checks": "PASS",
+      "manuscript_source": "manuscript/Figure/Real and Mirror Assignments.tex",
+      "index_convention": "Array positions are manuscript records 1,...,8; atom a_j is encoded as j-1",
+      "real_assignment_zero_based": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "mirror_assignment_zero_based": [
+        1,
+        3,
+        0,
+        2,
+        1,
+        3,
+        0,
+        2
+      ],
+      "mirror_orientation_mask": 43
+    },
+    "eight_record_with_two_isolated_atoms": {
+      "atoms": 6,
+      "records": 8,
+      "histogram": [
+        2,
+        2,
+        2,
+        2,
+        0,
+        0
+      ],
+      "record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "consistent_assignments": 18,
+      "uniform_guess_probability": {
+        "numerator": 1,
+        "denominator": 18
+      },
+      "histogram_guess_upper_bound": {
+        "numerator": 1,
+        "denominator": 12
+      },
+      "cycle_witness_guess_upper_bound": {
+        "numerator": 1,
+        "denominator": 16
+      },
+      "max_load_exponent": 2,
+      "max_load_bound": 4,
+      "component_max_exponent": 2,
+      "component_max_bound": 4,
+      "degree_product_bound": {
+        "numerator": 81,
+        "denominator": 16
+      },
+      "component_factor_degree_bound": {
+        "numerator": 81,
+        "denominator": 8
+      },
+      "incidence_permanent_bound": {
+        "numerator": 315,
+        "denominator": 32
+      },
+      "histogram_integer_bound": 12,
+      "component_integer_product_bound": 12,
+      "components_with_edges": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "base_orientation_mask": 212,
+      "cycle_record_indices_zero_based": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "cycle_reversal_family_size": 16,
+      "checks": "PASS",
+      "base_example": "eight_record_double_four_cycle",
+      "added_isolated_atom_indices_zero_based": [
+        4,
+        5
+      ],
+      "real_assignment_zero_based": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "mirror_assignment_zero_based": [
+        1,
+        3,
+        0,
+        2,
+        1,
+        3,
+        0,
+        2
+      ]
+    },
+    "disjoint_two_cycles": {
+      "atoms": 4,
+      "records": 4,
+      "histogram": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "consistent_assignments": 4,
+      "uniform_guess_probability": {
+        "numerator": 1,
+        "denominator": 4
+      },
+      "histogram_guess_upper_bound": {
+        "numerator": 1,
+        "denominator": 2
+      },
+      "cycle_witness_guess_upper_bound": {
+        "numerator": 1,
+        "denominator": 4
+      },
+      "max_load_exponent": 1,
+      "max_load_bound": 2,
+      "component_max_exponent": 2,
+      "component_max_bound": 4,
+      "degree_product_bound": {
+        "numerator": 1,
+        "denominator": 1
+      },
+      "component_factor_degree_bound": {
+        "numerator": 4,
+        "denominator": 1
+      },
+      "incidence_permanent_bound": {
+        "numerator": 3,
+        "denominator": 2
+      },
+      "histogram_integer_bound": 2,
+      "component_integer_product_bound": 4,
+      "components_with_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "base_orientation_mask": 5,
+      "cycle_record_indices_zero_based": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "cycle_reversal_family_size": 4,
+      "checks": "PASS"
+    },
+    "empty_graph_combinatorial_boundary_only": {
+      "atoms": 3,
+      "records": 0,
+      "histogram": [
+        0,
+        0,
+        0
+      ],
+      "record_labeled_edges": [],
+      "consistent_assignments": 1,
+      "uniform_guess_probability": {
+        "numerator": 1,
+        "denominator": 1
+      },
+      "histogram_guess_upper_bound": {
+        "numerator": 1,
+        "denominator": 1
+      },
+      "cycle_witness_guess_upper_bound": {
+        "numerator": 1,
+        "denominator": 1
+      },
+      "max_load_exponent": 0,
+      "max_load_bound": 1,
+      "component_max_exponent": 0,
+      "component_max_bound": 1,
+      "degree_product_bound": {
+        "numerator": 1,
+        "denominator": 1
+      },
+      "component_factor_degree_bound": {
+        "numerator": 1,
+        "denominator": 1
+      },
+      "incidence_permanent_bound": {
+        "numerator": 1,
+        "denominator": 1
+      },
+      "histogram_integer_bound": 1,
+      "component_integer_product_bound": 1,
+      "components_with_edges": [],
+      "base_orientation_mask": 0,
+      "cycle_record_indices_zero_based": [],
+      "cycle_reversal_family_size": 1,
+      "checks": "PASS"
+    },
+    "complete_graph_K5": {
+      "atoms": 5,
+      "records": 10,
+      "histogram": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "record_labeled_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "consistent_assignments": 24,
+      "uniform_guess_probability": {
+        "numerator": 1,
+        "denominator": 24
+      },
+      "histogram_guess_upper_bound": {
+        "numerator": 1,
+        "denominator": 16
+      },
+      "cycle_witness_guess_upper_bound": {
+        "numerator": 1,
+        "denominator": 8
+      },
+      "max_load_exponent": 2,
+      "max_load_bound": 4,
+      "component_max_exponent": 2,
+      "component_max_bound": 4,
+      "degree_product_bound": {
+        "numerator": 243,
+        "denominator": 32
+      },
+      "component_factor_degree_bound": {
+        "numerator": 243,
+        "denominator": 16
+      },
+      "incidence_permanent_bound": {
+        "numerator": 4644864,
+        "denominator": 390625
+      },
+      "histogram_integer_bound": 16,
+      "component_integer_product_bound": 16,
+      "components_with_edges": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "base_orientation_mask": 76,
+      "cycle_record_indices_zero_based": [
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          8
+        ],
+        [
+          4,
+          6,
+          9,
+          7
+        ]
+      ],
+      "cycle_reversal_family_size": 8,
+      "checks": "PASS"
+    }
+  },
+  "windmill_tightness_checks": [
+    {
+      "m": 1,
+      "unit_load_atoms": 1,
+      "records": 2,
+      "exact_count": 2
+    },
+    {
+      "m": 1,
+      "unit_load_atoms": 2,
+      "records": 3,
+      "exact_count": 2
+    },
+    {
+      "m": 1,
+      "unit_load_atoms": 3,
+      "records": 4,
+      "exact_count": 2
+    },
+    {
+      "m": 1,
+      "unit_load_atoms": 4,
+      "records": 5,
+      "exact_count": 2
+    },
+    {
+      "m": 1,
+      "unit_load_atoms": 5,
+      "records": 6,
+      "exact_count": 2
+    },
+    {
+      "m": 2,
+      "unit_load_atoms": 2,
+      "records": 4,
+      "exact_count": 4
+    },
+    {
+      "m": 2,
+      "unit_load_atoms": 3,
+      "records": 5,
+      "exact_count": 4
+    },
+    {
+      "m": 2,
+      "unit_load_atoms": 4,
+      "records": 6,
+      "exact_count": 4
+    },
+    {
+      "m": 2,
+      "unit_load_atoms": 5,
+      "records": 7,
+      "exact_count": 4
+    },
+    {
+      "m": 2,
+      "unit_load_atoms": 6,
+      "records": 8,
+      "exact_count": 4
+    },
+    {
+      "m": 3,
+      "unit_load_atoms": 3,
+      "records": 6,
+      "exact_count": 8
+    },
+    {
+      "m": 3,
+      "unit_load_atoms": 4,
+      "records": 7,
+      "exact_count": 8
+    },
+    {
+      "m": 3,
+      "unit_load_atoms": 5,
+      "records": 8,
+      "exact_count": 8
+    },
+    {
+      "m": 3,
+      "unit_load_atoms": 6,
+      "records": 9,
+      "exact_count": 8
+    },
+    {
+      "m": 3,
+      "unit_load_atoms": 7,
+      "records": 10,
+      "exact_count": 8
+    },
+    {
+      "m": 4,
+      "unit_load_atoms": 4,
+      "records": 8,
+      "exact_count": 16
+    },
+    {
+      "m": 4,
+      "unit_load_atoms": 5,
+      "records": 9,
+      "exact_count": 16
+    },
+    {
+      "m": 4,
+      "unit_load_atoms": 6,
+      "records": 10,
+      "exact_count": 16
+    },
+    {
+      "m": 4,
+      "unit_load_atoms": 7,
+      "records": 11,
+      "exact_count": 16
+    },
+    {
+      "m": 4,
+      "unit_load_atoms": 8,
+      "records": 12,
+      "exact_count": 16
+    },
+    {
+      "m": 5,
+      "unit_load_atoms": 5,
+      "records": 10,
+      "exact_count": 32
+    },
+    {
+      "m": 5,
+      "unit_load_atoms": 6,
+      "records": 11,
+      "exact_count": 32
+    },
+    {
+      "m": 5,
+      "unit_load_atoms": 7,
+      "records": 12,
+      "exact_count": 32
+    },
+    {
+      "m": 5,
+      "unit_load_atoms": 8,
+      "records": 13,
+      "exact_count": 32
+    },
+    {
+      "m": 5,
+      "unit_load_atoms": 9,
+      "records": 14,
+      "exact_count": 32
+    }
+  ],
+  "connected_unit_load_cycles": [
+    {
+      "atoms": 2,
+      "records": 2,
+      "exact_count": 2
+    },
+    {
+      "atoms": 3,
+      "records": 3,
+      "exact_count": 2
+    },
+    {
+      "atoms": 4,
+      "records": 4,
+      "exact_count": 2
+    },
+    {
+      "atoms": 5,
+      "records": 5,
+      "exact_count": 2
+    },
+    {
+      "atoms": 6,
+      "records": 6,
+      "exact_count": 2
+    },
+    {
+      "atoms": 7,
+      "records": 7,
+      "exact_count": 2
+    },
+    {
+      "atoms": 8,
+      "records": 8,
+      "exact_count": 2
+    }
+  ],
+  "two_atom_checks": [
+    {
+      "histogram": [
+        1,
+        1
+      ],
+      "exact_count": 2,
+      "max_load_bound": 2,
+      "incidence_permanent_bound": {
+        "numerator": 2,
+        "denominator": 1
+      },
+      "histogram_integer_bound": 2
+    },
+    {
+      "histogram": [
+        2,
+        2
+      ],
+      "exact_count": 6,
+      "max_load_bound": 4,
+      "incidence_permanent_bound": {
+        "numerator": 6,
+        "denominator": 1
+      },
+      "histogram_integer_bound": 6
+    },
+    {
+      "histogram": [
+        3,
+        3
+      ],
+      "exact_count": 20,
+      "max_load_bound": 8,
+      "incidence_permanent_bound": {
+        "numerator": 20,
+        "denominator": 1
+      },
+      "histogram_integer_bound": 20
+    },
+    {
+      "histogram": [
+        4,
+        4
+      ],
+      "exact_count": 70,
+      "max_load_bound": 16,
+      "incidence_permanent_bound": {
+        "numerator": 70,
+        "denominator": 1
+      },
+      "histogram_integer_bound": 70
+    },
+    {
+      "histogram": [
+        5,
+        5
+      ],
+      "exact_count": 252,
+      "max_load_bound": 32,
+      "incidence_permanent_bound": {
+        "numerator": 252,
+        "denominator": 1
+      },
+      "histogram_integer_bound": 252
+    },
+    {
+      "histogram": [
+        6,
+        6
+      ],
+      "exact_count": 924,
+      "max_load_bound": 64,
+      "incidence_permanent_bound": {
+        "numerator": 924,
+        "denominator": 1
+      },
+      "histogram_integer_bound": 924
+    }
+  ],
+  "counterexamples_to_unclaimed_strengthenings": {
+    "cycle_space_dimension_is_an_orientation_exponent": {
+      "graph": "K5",
+      "records": 10,
+      "active_atoms": 5,
+      "components": 1,
+      "histogram": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "exact_count": 24,
+      "incorrect_2_to_N_minus_K_plus_c": 64,
+      "incorrect_2_to_N_over_2": 32
+    },
+    "record_independence": {
+      "graph": "connected four-cycle, one record per edge",
+      "histogram": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "exact_count": 2,
+      "incorrect_independent_count": 16,
+      "uniform_guessing_probability": {
+        "numerator": 1,
+        "denominator": 2
+      },
+      "incorrect_product_guessing_probability": {
+        "numerator": 1,
+        "denominator": 16
+      }
+    },
+    "max_load_bound_is_exact_for_every_histogram": {
+      "histogram": [
+        2,
+        2
+      ],
+      "exact_count": 6,
+      "max_load_bound": 4
+    }
+  },
+  "interpretation_limits": [
+    "Enumeration supports but does not prove the general bounds.",
+    "The degree-product and incidence-permanent expressions are checked numerically here; literature applicability and proofs are established separately in the research report.",
+    "Minimum tables are exact only for the enumerated ranges; they are not extrapolated to larger inputs.",
+    "The empty graph is a combinatorial boundary test, not an admitted PhantomRange database (N>=1).",
+    "No claim of per-record independence, arbitrary-prior min-entropy, arbitrary auxiliary-information security, or encrypted-view posterior exactness is tested.",
+    "No sampler, EMM implementation, cryptographic reduction, runtime benchmark, or manuscript compilation is performed."
+  ]
+}

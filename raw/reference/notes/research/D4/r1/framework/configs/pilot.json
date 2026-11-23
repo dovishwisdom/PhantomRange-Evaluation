@@ -1,0 +1,413 @@
+{
+  "schema_version": 1,
+  "tier": "pilot",
+  "budget_seconds": 360,
+  "default_timeout_seconds": 20,
+  "rss_poll_seconds": 0.02,
+  "limits": {
+    "max_records": 16,
+    "max_endpoint_choices": 65536,
+    "cycle_max_records": 256,
+    "max_cycle_family": 4096,
+    "max_bound_records": 512
+  },
+  "cases": [
+    {
+      "id": "constructed_eight",
+      "sampler": "constructed",
+      "backend": "logical",
+      "dataset": {
+        "source": "synthetic",
+        "histogram": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "atom_width": 100,
+        "payload_bytes": 16,
+        "max_records": 20000,
+        "alpha": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3
+        ]
+      },
+      "pad_bytes": 128,
+      "queries": {
+        "count": 12,
+        "widths": [
+          1,
+          50,
+          100
+        ],
+        "mode": "mixed"
+      },
+      "query_repetitions": 2,
+      "disclosure_counts": [
+        0,
+        1,
+        2
+      ],
+      "prior": {
+        "weighted": true
+      },
+      "replicates": [
+        {
+          "id": "r1",
+          "data_seed": 20261001,
+          "mirror_seed": 30261001,
+          "query_seed": 40261001,
+          "handle_seed": 50261001,
+          "disclosure_seed": 60261001
+        }
+      ],
+      "measurements": [
+        "timing"
+      ],
+      "timeout_seconds": 10,
+      "constructed_mirror": [
+        1,
+        3,
+        0,
+        2,
+        1,
+        3,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "small_balanced",
+      "sampler": "conditional",
+      "backend": "logical",
+      "dataset": {
+        "source": "synthetic",
+        "histogram": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "atom_width": 100,
+        "payload_bytes": 16,
+        "max_records": 20000
+      },
+      "pad_bytes": 128,
+      "queries": {
+        "count": 12,
+        "widths": [
+          1,
+          50,
+          100
+        ],
+        "mode": "mixed"
+      },
+      "query_repetitions": 2,
+      "disclosure_counts": [
+        0,
+        1,
+        2
+      ],
+      "prior": {
+        "weighted": true
+      },
+      "replicates": [
+        {
+          "id": "r1",
+          "data_seed": 20261001,
+          "mirror_seed": 30261001,
+          "query_seed": 40261001,
+          "handle_seed": 50261001,
+          "disclosure_seed": 60261001
+        },
+        {
+          "id": "r2",
+          "data_seed": 20261002,
+          "mirror_seed": 30261002,
+          "query_seed": 40261002,
+          "handle_seed": 50261002,
+          "disclosure_seed": 60261002
+        }
+      ],
+      "measurements": [
+        "timing",
+        "memory"
+      ],
+      "timeout_seconds": 20
+    },
+    {
+      "id": "nonpower_empty_atom",
+      "sampler": "conditional",
+      "backend": "logical",
+      "dataset": {
+        "source": "synthetic",
+        "histogram": [
+          2,
+          2,
+          0,
+          2,
+          2
+        ],
+        "atom_width": 100,
+        "payload_bytes": 16,
+        "max_records": 20000
+      },
+      "pad_bytes": 128,
+      "queries": {
+        "count": 12,
+        "widths": [
+          1,
+          50,
+          100
+        ],
+        "mode": "mixed"
+      },
+      "query_repetitions": 2,
+      "disclosure_counts": [
+        0,
+        1,
+        2
+      ],
+      "prior": {
+        "weighted": true
+      },
+      "replicates": [
+        {
+          "id": "r1",
+          "data_seed": 20261001,
+          "mirror_seed": 30261001,
+          "query_seed": 40261001,
+          "handle_seed": 50261001,
+          "disclosure_seed": 60261001
+        }
+      ],
+      "measurements": [
+        "timing",
+        "memory"
+      ],
+      "timeout_seconds": 20
+    },
+    {
+      "id": "fine_rejection",
+      "sampler": "rejection",
+      "backend": "logical",
+      "dataset": {
+        "source": "synthetic",
+        "histogram": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "atom_width": 100,
+        "payload_bytes": 16,
+        "max_records": 20000
+      },
+      "pad_bytes": 128,
+      "queries": {
+        "count": 12,
+        "widths": [
+          1,
+          50,
+          100
+        ],
+        "mode": "mixed"
+      },
+      "query_repetitions": 2,
+      "disclosure_counts": [
+        0,
+        1,
+        2
+      ],
+      "prior": {
+        "weighted": true
+      },
+      "replicates": [
+        {
+          "id": "r1",
+          "data_seed": 20261001,
+          "mirror_seed": 30261001,
+          "query_seed": 40261001,
+          "handle_seed": 50261001,
+          "disclosure_seed": 60261001
+        },
+        {
+          "id": "r2",
+          "data_seed": 20261002,
+          "mirror_seed": 30261002,
+          "query_seed": 40261002,
+          "handle_seed": 50261002,
+          "disclosure_seed": 60261002
+        }
+      ],
+      "measurements": [
+        "timing",
+        "memory"
+      ],
+      "timeout_seconds": 20
+    },
+    {
+      "id": "coarse_conditional",
+      "sampler": "conditional",
+      "backend": "logical",
+      "dataset": {
+        "source": "synthetic",
+        "histogram": [
+          12,
+          6,
+          6
+        ],
+        "atom_width": 100,
+        "payload_bytes": 16,
+        "max_records": 20000
+      },
+      "pad_bytes": 128,
+      "queries": {
+        "count": 12,
+        "widths": [
+          1,
+          50,
+          100
+        ],
+        "mode": "mixed"
+      },
+      "query_repetitions": 2,
+      "disclosure_counts": [
+        0,
+        1,
+        2
+      ],
+      "prior": {
+        "weighted": true
+      },
+      "replicates": [
+        {
+          "id": "r1",
+          "data_seed": 20261001,
+          "mirror_seed": 30261001,
+          "query_seed": 40261001,
+          "handle_seed": 50261001,
+          "disclosure_seed": 60261001
+        }
+      ],
+      "measurements": [
+        "timing",
+        "memory"
+      ],
+      "timeout_seconds": 20
+    },
+    {
+      "id": "coarse_rejection_censor",
+      "sampler": "rejection",
+      "backend": "logical",
+      "dataset": {
+        "source": "synthetic",
+        "histogram": [
+          20,
+          20
+        ],
+        "atom_width": 100,
+        "payload_bytes": 16,
+        "max_records": 20000
+      },
+      "pad_bytes": 128,
+      "queries": {
+        "count": 12,
+        "widths": [
+          1,
+          50,
+          100
+        ],
+        "mode": "mixed"
+      },
+      "query_repetitions": 2,
+      "disclosure_counts": [
+        0,
+        1,
+        2
+      ],
+      "prior": {
+        "weighted": true
+      },
+      "replicates": [
+        {
+          "id": "r1",
+          "data_seed": 20261001,
+          "mirror_seed": 30261001,
+          "query_seed": 40261001,
+          "handle_seed": 50261001,
+          "disclosure_seed": 60261001
+        }
+      ],
+      "measurements": [
+        "timing",
+        "memory"
+      ],
+      "timeout_seconds": 2
+    },
+    {
+      "id": "infeasible",
+      "sampler": "conditional",
+      "backend": "logical",
+      "dataset": {
+        "source": "synthetic",
+        "histogram": [
+          5,
+          1,
+          1,
+          1
+        ],
+        "atom_width": 100,
+        "payload_bytes": 16,
+        "max_records": 20000
+      },
+      "pad_bytes": 128,
+      "queries": {
+        "count": 12,
+        "widths": [
+          1,
+          50,
+          100
+        ],
+        "mode": "mixed"
+      },
+      "query_repetitions": 2,
+      "disclosure_counts": [
+        0,
+        1,
+        2
+      ],
+      "prior": {
+        "weighted": true
+      },
+      "replicates": [
+        {
+          "id": "r1",
+          "data_seed": 20261001,
+          "mirror_seed": 30261001,
+          "query_seed": 40261001,
+          "handle_seed": 50261001,
+          "disclosure_seed": 60261001
+        }
+      ],
+      "measurements": [
+        "timing"
+      ],
+      "timeout_seconds": 5
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+PASS — bounded exact verification; not a general proof or deployment benchmark
+Environment: {"implementation": "CPython", "machine": "x86_64", "python": "3.12.14", "system": "Linux"}
+Command: python3 -B notes/research/D1/r1/verify_samplers.py --output-dir notes/research/D1/r1
+
+limits:
+{
+  "fisher_yates_N_inclusive": [
+    1,
+    6
+  ],
+  "full_histogram_N_inclusive": [
+    1,
+    7
+  ],
+  "full_histogram_atoms_inclusive": [
+    1,
+    4
+  ],
+  "randbelow_bounds_inclusive": [
+    2,
+    64
+  ],
+  "residual_R_inclusive": [
+    0,
+    6
+  ],
+  "residual_atoms_inclusive": [
+    0,
+    4
+  ]
+}
+
+residual_checks:
+{
+  "explicit_assignment_checks": 439666,
+  "methods": [
+    "rook formula",
+    "independent recurrence",
+    "explicit multiset sequences"
+  ],
+  "residual_Hall_equivalence": true,
+  "states": 13678,
+  "zero_count_states": 4042
+}
+
+conditional_checks:
+{
+  "all_leaf_probabilities_exactly_inverse_count": true,
+  "boundary_equality_histograms": 79,
+  "complete_mirror_leaves": 1491,
+  "feasible_histograms": 161,
+  "histograms_examined": 490,
+  "histograms_with_zero_atoms": 107,
+  "infeasible_histograms_rejected": 329,
+  "record_order_note": "All histogram cases use canonical real-record order; arbitrary orders follow the general labeled-record proof, not this finite check."
+}
+
+shuffle_checks:
+{
+  "accepted_one_trial_law_exactly_uniform": true,
+  "distinct_labeled_choice_paths": 873,
+  "every_multiset_assignment_preimages_equal_product_factorials": true,
+  "feasible_histogram_cases": 115,
+  "histogram_cases": 325
+}
+
+bit_oracle_checks:
+{
+  "bound_one_consumes_no_bits": true,
+  "bounds_checked": 63,
+  "power_of_two_has_no_rejection": true,
+  "rejected_blocks_before_acceptance": 2
+}
+
+Actual conditional implementation: exhaustive adaptive integer-oracle paths
+{"adaptive_draw_nodes": 2, "alpha": [0, 1], "atom_count": 2, "every_output_probability": "1", "outputs": 1}
+{"adaptive_draw_nodes": 5, "alpha": [0, 1, 2], "atom_count": 3, "every_output_probability": "1/2", "outputs": 2}
+{"adaptive_draw_nodes": 76, "alpha": [0, 1, 2, 3], "atom_count": 4, "every_output_probability": "1/9", "outputs": 9}
+{"adaptive_draw_nodes": 7, "alpha": [0, 0, 1, 2], "atom_count": 3, "every_output_probability": "1/2", "outputs": 2}
+{"adaptive_draw_nodes": 7, "alpha": [1, 3, 1, 2], "atom_count": 5, "every_output_probability": "1/2", "outputs": 2}
+
+Seeded execution smoke tests ONLY (not uniformity tests)
+{"alpha": [0, 0, 1, 1, 2, 2], "atom_count": 3, "mirror": [1, 2, 2, 0, 1, 0], "sampler": "sample_conditional", "seed": 20261026}
+{"alpha": [0, 0, 0, 1, 1, 1], "atom_count": 2, "mirror": [1, 1, 1, 0, 0, 0], "sampler": "sample_conditional", "seed": 20261027}
+{"alpha": [1, 4, 1, 3, 4, 3], "atom_count": 6, "mirror": [4, 3, 4, 1, 3, 1], "sampler": "sample_conditional", "seed": 20261028}
+{"alpha": [0, 1, 2, 3, 4, 5, 6, 7], "atom_count": 8, "mirror": [5, 7, 1, 4, 3, 2, 0, 6], "sampler": "sample_conditional", "seed": 20261029}
+{"alpha": [0, 0, 1, 1, 2, 2], "atom_count": 3, "mirror": [1, 2, 0, 2, 0, 1], "sampler": "sample_rejection", "seed": 20261026}
+{"alpha": [0, 0, 0, 1, 1, 1], "atom_count": 2, "mirror": [1, 1, 1, 0, 0, 0], "sampler": "sample_rejection", "seed": 20261027}
+{"alpha": [1, 4, 1, 3, 4, 3], "atom_count": 6, "mirror": [3, 3, 4, 1, 1, 4], "sampler": "sample_rejection", "seed": 20261028}
+{"alpha": [0, 1, 2, 3, 4, 5, 6, 7], "atom_count": 8, "mirror": [7, 0, 6, 5, 2, 1, 3, 4], "sampler": "sample_rejection", "seed": 20261029}
+
+Exact acceptance examples (no approximations):
+histogram | valid mirrors | multiset assignments | p_accept | E[attempts] | E[forbidden matches]
+(1, 1) | 1 | 2 | 1/2 | 2 | 1
+(1, 1, 1, 1) | 9 | 24 | 3/8 | 8/3 | 1
+(1, 1, 1, 1, 1, 1, 1, 1) | 14833 | 40320 | 2119/5760 | 5760/2119 | 1
+(2, 2) | 1 | 6 | 1/6 | 6 | 2
+(2, 2, 2) | 10 | 90 | 1/9 | 9 | 2
+(2, 2, 2, 2) | 297 | 2520 | 33/280 | 280/33 | 2
+(2, 2, 2, 2, 2, 2, 2, 2) | 10351036465 | 81729648000 | 26885809/212284800 | 212284800/26885809 | 2
+(2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2) | 526149167104704966948064477665 | 4015057936610313875842560000000 | 508356683192951658887018819/3879283030541366063616000000 | 3879283030541366063616000000/508356683192951658887018819 | 2
+(3, 3) | 1 | 20 | 1/20 | 20 | 3
+(5, 5) | 1 | 252 | 1/252 | 252 | 5
+(10, 10) | 1 | 184756 | 1/184756 | 184756 | 10
+(20, 20) | 1 | 137846528820 | 1/137846528820 | 137846528820 | 20
+(3, 2, 1) | 3 | 60 | 1/20 | 20 | 7/3
+(4, 2, 2) | 6 | 420 | 1/70 | 70 | 3
+(0, 2, 0, 2) | 1 | 6 | 1/6 | 6 | 2
+
+Scope exclusions:
+No timings or deployment performance measurements
+No empirical median-attempt claim
+No Poisson approximation asserted exact
+No mathematical proof inferred solely from these tests
+No D2/full-view security, D3 uncertainty bound, or D4 evaluation result

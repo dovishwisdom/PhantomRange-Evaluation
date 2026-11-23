@@ -1,0 +1,85 @@
+path	role	provenance
+.gitattributes	Package documentation or configuration	Approved evaluation package; byte-identical at .gitattributes
+.gitignore	Package documentation or configuration	Prepared for the standalone repository
+DATA_PROVENANCE.md	Package documentation or configuration	Prepared for the standalone repository
+FILES.tsv	Package documentation or configuration	Standalone file inventory
+MANIFEST.sha256	Package documentation or configuration	SHA-256 for every other distributed path
+RAW_REANALYSIS.md	Package documentation or configuration	Prepared for the standalone repository
+README.md	Package documentation or configuration	Prepared for the standalone repository
+RELEASE_READINESS.md	Package documentation or configuration	Prepared for the standalone repository
+REPRODUCE.md	Package documentation or configuration	Prepared for the standalone repository
+RESULTS_MAP.md	Package documentation or configuration	Prepared for the standalone repository
+data/costs-aesgcm-by-seed.csv	Published study derived observations, including ledger	Approved evaluation package; byte-identical at data/costs-aesgcm-by-seed.csv
+data/costs-aesgcm-summary.csv	Published study derived observations, including ledger	Approved evaluation package; byte-identical at data/costs-aesgcm-summary.csv
+data/costs-memory.csv	Published study derived observations, including ledger	Approved evaluation package; byte-identical at data/costs-memory.csv
+data/costs-query-seed-means.csv	Published study derived observations, including ledger	Approved evaluation package; byte-identical at data/costs-query-seed-means.csv
+data/integrity-job-status.csv	Published study derived observations, including ledger	Approved evaluation package; byte-identical at data/integrity-job-status.csv
+data/setup-observations.csv	Published study derived observations, including ledger	Approved evaluation package; byte-identical at data/setup-observations.csv
+data/uncertainty-bounds.csv	Published study derived observations, including ledger	Approved evaluation package; byte-identical at data/uncertainty-bounds.csv
+data/uncertainty-compact.csv	Published study derived observations, including ledger	Approved evaluation package; byte-identical at data/uncertainty-compact.csv
+data/uncertainty-posteriors.csv	Published study derived observations, including ledger	Approved evaluation package; byte-identical at data/uncertainty-posteriors.csv
+raw/analyze_costs.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/analyze_costs.py
+raw/analyze_uncertainty.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/analyze_uncertainty.py
+raw/archive-inventory.json	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/archive-inventory.json
+raw/audit_evidence.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/audit_evidence.py
+raw/make_query_supplement.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/make_query_supplement.py
+raw/prepare_inputs.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/prepare_inputs.py
+raw/reanalyze.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reanalyze.py
+raw/reference/notes/research/D1/r1/samplers.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D1/r1/samplers.py
+raw/reference/notes/research/D1/r1/verification-output.txt	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D1/r1/verification-output.txt
+raw/reference/notes/research/D1/r1/verification-results.json	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D1/r1/verification-results.json
+raw/reference/notes/research/D1/r1/verify_samplers.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D1/r1/verify_samplers.py
+raw/reference/notes/research/D2/r1/interface-verification.json	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D2/r1/interface-verification.json
+raw/reference/notes/research/D2/r1/interface-verification.txt	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D2/r1/interface-verification.txt
+raw/reference/notes/research/D2/r1/verify_interface.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D2/r1/verify_interface.py
+raw/reference/notes/research/D3/r1/verification-output.txt	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D3/r1/verification-output.txt
+raw/reference/notes/research/D3/r1/verification-results.json	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D3/r1/verification-results.json
+raw/reference/notes/research/D3/r1/verify_bounds.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D3/r1/verify_bounds.py
+raw/reference/notes/research/D4/r1/framework/check.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r1/framework/check.py
+raw/reference/notes/research/D4/r1/framework/configs/core.json	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r1/framework/configs/core.json
+raw/reference/notes/research/D4/r1/framework/configs/pilot.json	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r1/framework/configs/pilot.json
+raw/reference/notes/research/D4/r1/framework/d4eval/__init__.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r1/framework/d4eval/__init__.py
+raw/reference/notes/research/D4/r1/framework/d4eval/encrypted.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r1/framework/d4eval/encrypted.py
+raw/reference/notes/research/D4/r1/framework/d4eval/logical.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r1/framework/d4eval/logical.py
+raw/reference/notes/research/D4/r1/framework/d4eval/references.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r1/framework/d4eval/references.py
+raw/reference/notes/research/D4/r1/framework/d4eval/supervisor.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r1/framework/d4eval/supervisor.py
+raw/reference/notes/research/D4/r1/framework/d4eval/uncertainty.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r1/framework/d4eval/uncertainty.py
+raw/reference/notes/research/D4/r1/framework/d4eval/worker.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r1/framework/d4eval/worker.py
+raw/reference/notes/research/D4/r1/framework/plot.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r1/framework/plot.py
+raw/reference/notes/research/D4/r1/framework/regression.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r1/framework/regression.py
+raw/reference/notes/research/D4/r1/framework/run.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r1/framework/run.py
+raw/reference/notes/research/D4/r1/framework/tests/test_encrypted.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r1/framework/tests/test_encrypted.py
+raw/reference/notes/research/D4/r1/framework/tests/test_exports.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r1/framework/tests/test_exports.py
+raw/reference/notes/research/D4/r1/framework/tests/test_logical.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r1/framework/tests/test_logical.py
+raw/reference/notes/research/D4/r1/framework/tests/test_supervisor.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r1/framework/tests/test_supervisor.py
+raw/reference/notes/research/D4/r1/framework/tests/test_uncertainty.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r1/framework/tests/test_uncertainty.py
+raw/reference/notes/research/D4/r1/framework/tests/test_worker.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r1/framework/tests/test_worker.py
+raw/reference/notes/research/D4/r2/framework/check.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r2/framework/check.py
+raw/reference/notes/research/D4/r2/framework/configs/optional_crypto.json	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r2/framework/configs/optional_crypto.json
+raw/reference/notes/research/D4/r2/framework/configs/windows_followup.json	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r2/framework/configs/windows_followup.json
+raw/reference/notes/research/D4/r2/framework/d4eval/__init__.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r2/framework/d4eval/__init__.py
+raw/reference/notes/research/D4/r2/framework/d4eval/checkpoint.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r2/framework/d4eval/checkpoint.py
+raw/reference/notes/research/D4/r2/framework/d4eval/encrypted.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r2/framework/d4eval/encrypted.py
+raw/reference/notes/research/D4/r2/framework/d4eval/logical.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r2/framework/d4eval/logical.py
+raw/reference/notes/research/D4/r2/framework/d4eval/references.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r2/framework/d4eval/references.py
+raw/reference/notes/research/D4/r2/framework/d4eval/supervisor.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r2/framework/d4eval/supervisor.py
+raw/reference/notes/research/D4/r2/framework/d4eval/uncertainty.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r2/framework/d4eval/uncertainty.py
+raw/reference/notes/research/D4/r2/framework/d4eval/worker.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r2/framework/d4eval/worker.py
+raw/reference/notes/research/D4/r2/framework/plot.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r2/framework/plot.py
+raw/reference/notes/research/D4/r2/framework/regression.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r2/framework/regression.py
+raw/reference/notes/research/D4/r2/framework/run.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r2/framework/run.py
+raw/reference/notes/research/D4/r2/framework/tests/test_checkpoint.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r2/framework/tests/test_checkpoint.py
+raw/reference/notes/research/D4/r2/framework/tests/test_encrypted.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r2/framework/tests/test_encrypted.py
+raw/reference/notes/research/D4/r2/framework/tests/test_exports.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r2/framework/tests/test_exports.py
+raw/reference/notes/research/D4/r2/framework/tests/test_instrumentation.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r2/framework/tests/test_instrumentation.py
+raw/reference/notes/research/D4/r2/framework/tests/test_logical.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r2/framework/tests/test_logical.py
+raw/reference/notes/research/D4/r2/framework/tests/test_supervisor.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r2/framework/tests/test_supervisor.py
+raw/reference/notes/research/D4/r2/framework/tests/test_uncertainty.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r2/framework/tests/test_uncertainty.py
+raw/reference/notes/research/D4/r2/framework/tests/test_worker.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r2/framework/tests/test_worker.py
+reference/figure-3.png	Canonical exhibit fingerprint or publication image	Approved evaluation package; byte-identical at reference/figure-3.png
+reference/published-hashes.json	Canonical exhibit fingerprint or publication image	Approved evaluation package; byte-identical at reference/published-hashes.json
+requirements.txt	Package documentation or configuration	Approved evaluation package; byte-identical at requirements.txt
+scripts/make_publication.py	Rendering and verification	Approved evaluation package; byte-identical at scripts/make_publication.py
+scripts/regenerate.py	Rendering and verification	Approved evaluation package; byte-identical at scripts/regenerate.py
+scripts/verify_manifest.py	Rendering and verification	Approved evaluation package; byte-identical at scripts/verify_manifest.py
+validation/level-a.json	Standalone package validation	Output verification, isolated Python 3.12 environment
