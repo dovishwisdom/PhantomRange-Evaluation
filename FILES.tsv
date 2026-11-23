@@ -18,6 +18,11 @@ data/setup-observations.csv	Published study derived observations, including ledg
 data/uncertainty-bounds.csv	Published study derived observations, including ledger	Approved evaluation package; byte-identical at data/uncertainty-bounds.csv
 data/uncertainty-compact.csv	Published study derived observations, including ledger	Approved evaluation package; byte-identical at data/uncertainty-compact.csv
 data/uncertainty-posteriors.csv	Published study derived observations, including ledger	Approved evaluation package; byte-identical at data/uncertainty-posteriors.csv
+original-zips/D4-20261027-194245.zip	Original Windows experimental evidence archive	Author-supplied original; matched RAW_REANALYSIS.md and raw/archive-inventory.json
+original-zips/D4-original-core.zip	Original Windows experimental evidence archive	Author-supplied original; matched RAW_REANALYSIS.md and raw/archive-inventory.json
+original-zips/D4-r2-crypto-20261029-171048.zip	Original Windows experimental evidence archive	Author-supplied original; matched RAW_REANALYSIS.md and raw/archive-inventory.json
+original-zips/D4-r2-followup-evidence.zip	Original Windows experimental evidence archive	Author-supplied original; matched RAW_REANALYSIS.md and raw/archive-inventory.json
+original-zips/SHA256SUMS	SHA-256 checksums for the four original Windows ZIPs	Calculated from the four approved original archives
 raw/analyze_costs.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/analyze_costs.py
 raw/analyze_uncertainty.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/analyze_uncertainty.py
 raw/archive-inventory.json	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/archive-inventory.json
