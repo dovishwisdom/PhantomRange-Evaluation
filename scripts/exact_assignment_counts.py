@@ -133,12 +133,11 @@ def count_by_record(alpha, mirror, histogram):
     return states.get(tuple(histogram), 0)
 
 
-def count_instance(archive, size, replicate):
+def count_instance(archive, members, size, replicate):
     job_id = f"encrypted_{size}__{replicate}__timing"
-    # These are the original Windows ZIP member names.
-    prefix = f"results\\jobs\\{job_id}\\"
-    job = json.loads(archive.read(prefix + "job.json"))
-    result = json.loads(archive.read(prefix + "result.json"))
+    prefix = f"results/jobs/{job_id}/"
+    job = json.loads(archive.read(members[prefix + "job.json"]))
+    result = json.loads(archive.read(members[prefix + "result.json"]))
     histogram = job["case"]["dataset"]["histogram"]
     seeds = job["replicate"]
     summary = result["summary"]
@@ -182,7 +181,13 @@ def main():
         if hashlib.file_digest(stream, "sha256").hexdigest() != checksums[ARCHIVE.name]:
             raise ValueError(f"{ARCHIVE.name}: archive SHA-256 mismatch")
     with ZipFile(ARCHIVE) as archive:
-        rows = [count_instance(archive, size, rep)
+        # zipfile can expose the Windows archive's backslashes as slashes.
+        # Look up a portable name, then read the original ZipInfo entry.
+        entries = archive.infolist()
+        members = {entry.filename.replace("\\", "/"): entry for entry in entries}
+        if len(members) != len(entries):
+            raise ValueError(f"{ARCHIVE.name}: ambiguous member paths")
+        rows = [count_instance(archive, members, size, rep)
                 for size in (32, 128) for rep in ("r21", "r22")]
 
     # Complete all four comparisons before replacing a previously verified CSV.
