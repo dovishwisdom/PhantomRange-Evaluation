@@ -62,7 +62,7 @@ def main():
         ("Core", "core", None, r"8--10,000", "3", "T/M"),
         ("Follow-up", "followup", None, r"8, 128", "replay", "T/R"),
         ("Records only", "aesgcm", "records", "32, 128", "2", "T/R"),
-        ("Encrypted EMM", "aesgcm", "encrypted", "32, 128", "2", "T/R")]
+        ("EMM + records", "aesgcm", "encrypted", "32, 128", "2", "T/R")]
     lines = []
     for name, cohort, backend, n, reps, modes in specifications:
         rows = [r for r in jobs if r["cohort"] == cohort and (backend is None or r["backend"] == backend)]
@@ -73,19 +73,30 @@ def main():
                      "/".join(str(counts[s]) for s in ("ok", "timeout", "error", "infeasible")))
     write_csv(tables / "protocol.csv", protocol)
     table(tables / "d4-protocol-r4.tex", "Protocol and original execution coverage.",
-          "tab:d4-protocol", "llrlrr", r"Cohort & $N$ & Seeds & Mode & Jobs & O/T/E/I", lines,
-          r"Seeds are per parameter cell. T: timing; M: allocation tracking plus RSS polling; R: RSS polling only. "
-          r"O/T/E/I: completed/timeout/error/infeasible jobs. Replayed instrumentation and follow-up runs are not additional independent seeds.")
-    # Table 2: original Core timing seeds only, with original failure denominator.
+          "tab:d4-protocol", "llrlrr", r"Cohort & $N$ & Seeds & Mode & Jobs & C/TO/E/I", lines,
+          r"Seeds is the number of replicates per parameter cell; Follow-up reruns Core replicates. "
+          r"A slash in Mode separates the modes of separately executed jobs. "
+          r"Modes: T, timing; M, allocation tracking plus resident set size (RSS) polling; R, RSS polling only. "
+          r"C/TO/E/I: completed/timed-out/error/infeasible jobs. Replayed instrumentation and follow-up runs are not additional independent seeds.")
+    # Table 2: the three Core seeds per histogram. A Core seed whose timing pass did not
+    # complete is represented by the Follow-up rerun of the same instance (same case and
+    # replicate), which the table note states.
     privacy = []; lines = []
-    specs = [("unit8", r"$(1^8)$"), ("balanced8", r"$(2^4)$"),
-             ("skew8", r"$(4,2,1,1)$"), ("nonpower8", r"$(2,2,0,2,2)$")]
+    specs = [("unit8", r"\((1^8)\)"), ("balanced8", r"\((2^4)\)"),
+             ("skew8", r"\((4,2,1,1)\)"), ("nonpower8", r"\((2,2,0,2,2)\)")]
     for case, label in specs:
         rows = [r for r in exact if r["cohort"] == "core" and r["case_id"] == case]
+        core_seeds = {r["replicate_id"] for r in rows}
+        reruns = [r for r in exact if r["cohort"] == "followup" and r["case_id"] == case
+                  and r["replicate_id"] not in core_seeds]
+        rows = sorted(rows + reruns, key=lambda r: r["replicate_id"])
+        assert len({r["replicate_id"] for r in rows}) == len(rows) == 3
+        assert [r["replicate_id"] for r in reruns] == (["r13"] if case == "nonpower8" else [])
         vals = {k: [int(r[k]) for r in rows] for k in
                 ("exact_worlds", "histogram_bound", "support_after_1", "unique_undisclosed_after_1")}
         gaps = [float(r["histogram_gap_bits"]) for r in rows]
-        item = {"case_id": case, "seeds_completed": len(rows), "seeds_planned": 3,
+        item = {"case_id": case, "seeds_included": len(rows), "seeds_planned": 3,
+                "seeds_from_followup_rerun": len(reruns),
                 "worlds": extent(vals["exact_worlds"]), "histogram_bound": extent(vals["histogram_bound"]),
                 "gap_bits": extent(gaps, 3), "support_after_one": extent(vals["support_after_1"]),
                 "additional_determined_after_one": extent(vals["unique_undisclosed_after_1"]),
@@ -94,10 +105,18 @@ def main():
         lines.append(f"{label} & {len(rows)}/3 & {item['worlds']} & {item['histogram_bound']} & "
                      f"{item['gap_bits']} & {item['support_after_one']} & {item['additional_determined_after_one']}")
     write_csv(tables / "uncertainty.csv", privacy)
-    table(tables / "d4-uncertainty-r4.tex", "Exact eight-record worlds, histogram bounds, and disclosure sensitivity.",
-          "tab:d4-uncertainty", "lrrrrrr", r"Histogram & Seeds & $|\mathcal L|$ & $B_{\mathrm{hist}}$ & Gap & $|\mathcal L_1|$ & $U_1$", lines,
-          r"$(c^k)$ denotes $k$ repeats of $c$. Ranges cover completed Core timing seeds, not confidence intervals. Gap is $\log_2(|\mathcal L|/B_{\mathrm{hist}})$ bits before disclosure. "
-          r"$\mathcal L_1$ retains worlds consistent with one disclosed record; $U_1$ counts additional uniquely determined records. No histogram bound is applied after disclosure.")
+    table(tables / "d4-uncertainty-r4.tex",
+          "Exact consistent-assignment counts for eight-record instances, histogram bounds, and disclosure sensitivity.",
+          "tab:d4-uncertainty", "lrrrrrr",
+          r"Histogram & Seeds & \(|\mathcal L|\) & \(B_{\mathrm{hist}}\) & Gap & \(|\mathcal L_1|\) & \(U_1\)", lines,
+          r"\((c^k)\) denotes \(k\) repeats of \(c\). Seeds gives included/planned Core seeds. "
+          r"Ranges span the three Core seeds; they are not confidence intervals. "
+          r"For \((2,2,0,2,2)\), the values of the third seed come from the Follow-up rerun of the same instance, "
+          r"because its Core timing pass ended with an error. "
+          r"Gap is \(\log_2(|\mathcal L|/B_{\mathrm{hist}})\) bits before disclosure. "
+          r"\(\mathcal L_1\) contains the consistent assignments that agree with the disclosed real atom of one record. "
+          r"\(U_1\) counts additional records whose real atoms are uniquely determined. "
+          r"No histogram bound, whether from the original or from the residual histogram, is applied after disclosure.")
     # Table 3: actual encrypted backend per-seed bytes, not logical/system cost.
     storage = []; lines = []
     encrypted = [r for r in jobs if r["cohort"] == "aesgcm" and r["backend"] == "encrypted"
@@ -109,14 +128,16 @@ def main():
                  "baseline_three_component_serialized_bytes", "phantom_three_component_serialized_bytes",
                  "baseline_record_store_serialized_bytes", "source_job_result")}
         storage.append(item)
+        size = lambda key: f"{int(r[key]):,}"  # thousands separators in byte counts
         lines.append(f"{r['N']} & {r['replicate_id']} & {r['baseline_pointers']}/{r['phantom_pointers']} & "
-                     f"{r['baseline_emm_serialized_bytes']}/{r['phantom_emm_serialized_bytes']} & "
-                     f"{r['baseline_three_component_serialized_bytes']}/{r['phantom_three_component_serialized_bytes']}")
+                     f"{size('baseline_emm_serialized_bytes')}/{size('phantom_emm_serialized_bytes')} & "
+                     f"{size('baseline_three_component_serialized_bytes')}/{size('phantom_three_component_serialized_bytes')}")
     write_csv(tables / "encrypted-storage.csv", storage)
-    table(tables / "d4-storage-r4.tex", "Paired storage for the encrypted EMM backend.",
-          "tab:d4-storage", "rr r r r", r"$N$ & Seed & Pointers & EMM bytes & Total bytes", lines,
-          r"Each entry is Real-only/PhantomRange. Total is index + record store + public-parameter JSON, excluding runtime objects and network framing. "
-          r"The shared record-store size is 5,820 bytes at $N=32$ and 23,196 bytes at $N=128$.")
+    table(tables / "d4-storage-r4.tex", "Paired storage for the EMM + records backend.",
+          "tab:d4-storage", "rr r r r", r"\(N\) & Seed & Pointers & EMM bytes & Total bytes", lines,
+          r"Entries are Real-only/PhantomRange; r21 and r22 label the two replicates. "
+          r"Total is index + record store + public-parameter JSON, excluding runtime objects, filesystem overhead, and network framing. "
+          r"The shared record-store size is 5,820 bytes at \(N=32\) and 23,196 bytes at \(N=128\).")
     # Table 4: two seed means; no statistical claim from 96 repeated query rows.
     latency = []; lines = []
     for r in sorted(aes, key=lambda r: (int(r["N"]), r["backend"] != "records")):
@@ -125,14 +146,16 @@ def main():
             item[scheme + "_ms"] = float(r[scheme + "_mean_local_pipeline_ns_mean_of_two_seed_means"]) / 1e6
             item[scheme + "_fetches"] = float(r[scheme + "_mean_distinct_fetches_mean_of_two_seed_means"])
         latency.append(item)
-        name = "Records" if r["backend"] == "records" else "EMM + records"
+        name = "Records only" if r["backend"] == "records" else "EMM + records"
         lines.append(f"{r['N']} & {name} & {item['real_only_ms']:.3f}/{item['phantomrange_ms']:.3f} & "
                      f"{item['real_only_fetches']:.2f}/{item['phantomrange_fetches']:.2f}")
     write_csv(tables / "local-query.csv", latency)
     table(tables / "d4-query-r4.tex", "Paired local query latency and distinct record fetches.",
-          "tab:d4-query", "rlrr", r"$N$ & Encrypted scope & Time (ms) & Fetches", lines,
-          r"Entries are Real-only/PhantomRange. Average each seed's 24 queries replayed twice, then average the two seed means. "
-          r"Records encrypts only the record store; EMM + records also encrypts postings. No network latency is included. Individual seed means are reported in supplementary Table S1.")
+          "tab:d4-query", "rlrr", r"\(N\) & Encrypted scope & Time (ms) & Fetches", lines,
+          r"Entries are Real-only/PhantomRange. "
+          r"For each seed, we run each of the 24 queries twice and average the measurements separately for latency and fetch count. "
+          r"For each metric, we then take the arithmetic mean of the two seed means. "
+          r"Records only encrypts the record store alone; EMM + records also encrypts the posting lists. No network latency is included.")
     # One journal-width figure, separate categorical profiles instead of N-only trends.
     import matplotlib
     matplotlib.use("Agg")
@@ -142,7 +165,7 @@ def main():
     panels = [
         ("(a) Logical, conditional", "core", ["conditional32", "conditional128", "coarse128"],
          ["32 / 16\nload 2", "128 / 64\nload 2", "128 / 3\n$(64,32,32)$"]),
-        ("(b) Logical: rejection", "core", ["rejection32", "rejection128", "rejection2000", "rejection10000"],
+        ("(b) Logical, rejection", "core", ["rejection32", "rejection128", "rejection2000", "rejection10000"],
          ["32 / 16", "128 / 64", "2k / 1k", "10k / 5k"]),
         ("(c) AES-GCM, conditional", "aesgcm", ["encrypted_32", "encrypted_128"],
          ["32 / 4\n$(8,8,8,8)$", "128 / 4\n$(32,32,32,32)$"])]
@@ -173,7 +196,7 @@ def main():
         ax.set_yscale("log")
         ax.set_xlim(-.55, len(cases)-.45)
         ax.grid(axis="y", which="major", linewidth=.4, color=".8")
-        ax.set_xlabel("$N$ / $A$")
+        ax.set_xlabel("records $N$ / atoms $A$")
     axes[0].set_ylabel("Time (ms; logarithmic scale)")
     handles, labels = axes[0].get_legend_handles_labels()
     fig.legend(handles, labels, loc="upper center", ncols=3, frameon=False,

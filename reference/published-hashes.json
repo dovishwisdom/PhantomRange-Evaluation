@@ -7,21 +7,21 @@
     "uncertainty-compact.csv": "393db917577c4127125d8d7a6c581a62bd307c03c87155ae74ce48b14a59a692"
   },
   "outputs": {
-    "figures/d4-setup-r4.png": "52186c40816c65856688aed8ecdef9be1da577871381fb461f69e697d6b420a1",
-    "figures/setup-points.csv": "ad2ccaacf7adb3420db47aa8686004abd2e5b14a73dc02796293b50081769fa3",
-    "tables/d4-protocol-r4.tex": "65694fe103f9126447e43e00634609e4f57073537cc64f0a1f0e483af89b6a0f",
-    "tables/d4-query-r4.tex": "1920944f0ffdbc3138f576f483ec42a81b071beaece6029355ed324e70b96e22",
-    "tables/d4-storage-r4.tex": "f22f7f31881de50f0e9de0a5c18774d896cbbe716546975f2bd8ba6b941fb329",
-    "tables/d4-uncertainty-r4.tex": "54712b1d0da99eab6d5defcd5e47ff3b06122edc09e3bfb7c2e853fdf08f7f51",
+    "figures/d4-setup-r4.png": "77f10ae1332895c9d70e4409801afa723b086e378d8ed6f203148d8e44c4ebb8",
+    "figures/setup-points.csv": "7187e0ffc404568cb7e904fb912ede4ad7761dd0c8c0ebd595ffaab79c0125d7",
+    "tables/d4-protocol-r4.tex": "1967ec2777ded4fc6e8ad404b91dcf8c6ef9d147c28827ad7ee1f8fb0146d99c",
+    "tables/d4-query-r4.tex": "138bd2dee63964160ed0f82a99ab84e56010b318d67127fa008a34c2c78229ae",
+    "tables/d4-storage-r4.tex": "0dfb5394fa9cf38f9f5bcd3e1a8394fb155d2ab115c7a0fe81d193dc1a69ff79",
+    "tables/d4-uncertainty-r4.tex": "c76406b569dc1c1b5e6a1a7b989c15583e335a8a88115ba2f29baf9e0ca41557",
     "tables/encrypted-storage.csv": "5011f1df6ff147be9b349ced862a62df5454f611f53c9ff70f7ddf02744256d7",
     "tables/local-query.csv": "5c1fd34f15c0fcd9090374e8b839a686e0d5b76a6b6fe4a9ecb1383792991534",
-    "tables/protocol.csv": "aaa4f4055bdf7bbaf6096fb98924a0f86e022a6dfdc366dbc6c2258c0506c5e7",
-    "tables/uncertainty.csv": "ee5e390c60f4d9d381f121200bace6f4adbd53fb7942ffa22416531648835223",
+    "tables/protocol.csv": "44388b29128453f7c6a235e513fdb9014dbefe53c9a01adb5835dc05344898fe",
+    "tables/uncertainty.csv": "0536028606b408b04f517ab12fdc147c9a59be49ca7cebe42edc52c5ebf7c81f",
     "supplementary/query-seed-means.csv": "b48a71ca2b353dafd74f8bb850f4bffc36e046f5addc3b4c667df2b21e88981e",
     "supplementary/query-seed-means.tex": "0bd191027b0a271175c3e6d5433e9ec9b5efb447f03f085adfdc39eaf07e5d91"
   },
   "figure": {
-    "rgba_sha256": "0213f97c2b25ed9e187018d3a6faadf874928d418d0f2edbb23a904e7c401a23",
+    "rgba_sha256": "11aa9946323e2fd8cb4df23357fe6e60a107c372862f891cb8d092b88b30d30c",
     "width": 4296,
     "height": 1800
   }

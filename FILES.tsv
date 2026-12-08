@@ -83,11 +83,11 @@ raw/reference/notes/research/D4/r2/framework/tests/test_logical.py	Historical Le
 raw/reference/notes/research/D4/r2/framework/tests/test_supervisor.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r2/framework/tests/test_supervisor.py
 raw/reference/notes/research/D4/r2/framework/tests/test_uncertainty.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r2/framework/tests/test_uncertainty.py
 raw/reference/notes/research/D4/r2/framework/tests/test_worker.py	Historical Level B analysis, archive checks and required fixtures	Approved evaluation package; byte-identical at raw/reference/notes/research/D4/r2/framework/tests/test_worker.py
-reference/figure-3.png	Canonical exhibit fingerprint or publication image	Approved evaluation package; byte-identical at reference/figure-3.png
-reference/published-hashes.json	Canonical exhibit fingerprint or publication image	Approved evaluation package; byte-identical at reference/published-hashes.json
+reference/figure-3.png	Canonical exhibit fingerprint or publication image	Approved evaluation package; revised to match the final manuscript tables and Figure 3 labels
+reference/published-hashes.json	Canonical exhibit fingerprint or publication image	Approved evaluation package; revised to match the final manuscript tables and Figure 3 labels
 requirements.txt	Package documentation or configuration	Approved evaluation package; byte-identical at requirements.txt
 scripts/exact_assignment_counts.py	Exact assignment replay and counting	Independent standard-library replay using the original Windows job seeds and checkpoints
-scripts/make_publication.py	Rendering and verification	Approved evaluation package; byte-identical at scripts/make_publication.py
+scripts/make_publication.py	Rendering and verification	Approved evaluation package; revised to match the final manuscript tables and Figure 3 labels
 scripts/regenerate.py	Rendering and verification	Approved evaluation package; byte-identical at scripts/regenerate.py
 scripts/verify_manifest.py	Rendering and verification	Approved evaluation package; byte-identical at scripts/verify_manifest.py
 validation/level-a.json	Standalone package validation	Output verification, isolated Python 3.12 environment

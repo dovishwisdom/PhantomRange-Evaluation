@@ -28,7 +28,7 @@ Use a new output directory for each run. The program verifies the five data file
 |---|---|---|
 | `figures/d4-setup-r4.png`, `figures/setup-points.csv` | `setup-observations.csv` | 75 stage durations from 25 completed timing jobs in nine selected profiles. Both the plotted numbers and the 4,296 × 1,800 RGBA image are checked. |
 | `tables/d4-protocol-r4.tex`, `tables/protocol.csv` | `setup-observations.csv` | Five groups spanning 105 planned jobs, including all statuses. `integrity-job-status.csv` gives their phases, modes, seeds, and record locators. |
-| `tables/d4-uncertainty-r4.tex`, `tables/uncertainty.csv` | `uncertainty-compact.csv` | Counts and bound gaps from completed Core timing rows, with the original three-seed denominator for each histogram. |
+| `tables/d4-uncertainty-r4.tex`, `tables/uncertainty.csv` | `uncertainty-compact.csv` | Counts and bound gaps for the three Core seeds of each histogram. The Follow-up rerun of the same instance supplies `nonpower8` seed r13, whose Core timing pass ended with an error. |
 | `tables/d4-storage-r4.tex`, `tables/encrypted-storage.csv` | `setup-observations.csv` | Four size/seed rows from the encrypted EMM timing jobs. |
 | `tables/d4-query-r4.tex`, `tables/local-query.csv` | `costs-aesgcm-summary.csv` | Four size/backend rows reporting equal-weight averages of two seed means. |
 | `supplementary/query-seed-means.tex` and `.csv` | `costs-query-seed-means.csv` | Eight paired seed rows with 16 scheme-specific means. Both complete files are checked. |
