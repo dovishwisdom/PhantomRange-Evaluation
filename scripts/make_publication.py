@@ -197,6 +197,7 @@ def main():
         ax.set_xlim(-.55, len(cases)-.45)
         ax.grid(axis="y", which="major", linewidth=.4, color=".8")
         ax.set_xlabel("records $N$ / atoms $A$")
+    fig.align_xlabels(axes)
     axes[0].set_ylabel("Time (ms; logarithmic scale)")
     handles, labels = axes[0].get_legend_handles_labels()
     fig.legend(handles, labels, loc="upper center", ncols=3, frameon=False,

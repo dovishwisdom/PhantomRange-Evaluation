@@ -13,7 +13,7 @@
   },
   "figure_points": 75,
   "output_sha256": {
-    "figures/d4-setup-r4.png": "77f10ae1332895c9d70e4409801afa723b086e378d8ed6f203148d8e44c4ebb8",
+    "figures/d4-setup-r4.png": "93750a660c283caff0ccc85a2e07c5e8dc77e70080bdbb11c315818ce3be5341",
     "figures/setup-points.csv": "7187e0ffc404568cb7e904fb912ede4ad7761dd0c8c0ebd595ffaab79c0125d7",
     "tables/d4-protocol-r4.tex": "1967ec2777ded4fc6e8ad404b91dcf8c6ef9d147c28827ad7ee1f8fb0146d99c",
     "tables/d4-query-r4.tex": "138bd2dee63964160ed0f82a99ab84e56010b318d67127fa008a34c2c78229ae",

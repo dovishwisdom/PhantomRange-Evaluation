@@ -7,7 +7,7 @@
     "uncertainty-compact.csv": "393db917577c4127125d8d7a6c581a62bd307c03c87155ae74ce48b14a59a692"
   },
   "outputs": {
-    "figures/d4-setup-r4.png": "77f10ae1332895c9d70e4409801afa723b086e378d8ed6f203148d8e44c4ebb8",
+    "figures/d4-setup-r4.png": "93750a660c283caff0ccc85a2e07c5e8dc77e70080bdbb11c315818ce3be5341",
     "figures/setup-points.csv": "7187e0ffc404568cb7e904fb912ede4ad7761dd0c8c0ebd595ffaab79c0125d7",
     "tables/d4-protocol-r4.tex": "1967ec2777ded4fc6e8ad404b91dcf8c6ef9d147c28827ad7ee1f8fb0146d99c",
     "tables/d4-query-r4.tex": "138bd2dee63964160ed0f82a99ab84e56010b318d67127fa008a34c2c78229ae",
@@ -21,7 +21,7 @@
     "supplementary/query-seed-means.tex": "0bd191027b0a271175c3e6d5433e9ec9b5efb447f03f085adfdc39eaf07e5d91"
   },
   "figure": {
-    "rgba_sha256": "11aa9946323e2fd8cb4df23357fe6e60a107c372862f891cb8d092b88b30d30c",
+    "rgba_sha256": "4d5bc7c0ee9fee1136269c1e5ad30d50160f88f883dc43ce5cf4c3bf551fe88e",
     "width": 4296,
     "height": 1800
   }
