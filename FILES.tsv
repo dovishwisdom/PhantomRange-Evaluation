@@ -13,6 +13,7 @@ data/costs-aesgcm-by-seed.csv	Published study derived observations, including le
 data/costs-aesgcm-summary.csv	Published study derived observations, including ledger	Approved evaluation package; byte-identical at data/costs-aesgcm-summary.csv
 data/costs-memory.csv	Published study derived observations, including ledger	Approved evaluation package; byte-identical at data/costs-memory.csv
 data/costs-query-seed-means.csv	Published study derived observations, including ledger	Approved evaluation package; byte-identical at data/costs-query-seed-means.csv
+data/exact-assignment-counts.csv	Supplementary exact assignment counts	Replayed AES-GCM seed pairs; Eq. (17) and record-level DP agree
 data/integrity-job-status.csv	Published study derived observations, including ledger	Approved evaluation package; byte-identical at data/integrity-job-status.csv
 data/setup-observations.csv	Published study derived observations, including ledger	Approved evaluation package; byte-identical at data/setup-observations.csv
 data/uncertainty-bounds.csv	Published study derived observations, including ledger	Approved evaluation package; byte-identical at data/uncertainty-bounds.csv
@@ -84,6 +85,7 @@ raw/reference/notes/research/D4/r2/framework/tests/test_worker.py	Historical Lev
 reference/figure-3.png	Canonical exhibit fingerprint or publication image	Approved evaluation package; byte-identical at reference/figure-3.png
 reference/published-hashes.json	Canonical exhibit fingerprint or publication image	Approved evaluation package; byte-identical at reference/published-hashes.json
 requirements.txt	Package documentation or configuration	Approved evaluation package; byte-identical at requirements.txt
+scripts/exact_assignment_counts.py	Exact assignment replay and counting	Independent standard-library replay using the original Windows job seeds and checkpoints
 scripts/make_publication.py	Rendering and verification	Approved evaluation package; byte-identical at scripts/make_publication.py
 scripts/regenerate.py	Rendering and verification	Approved evaluation package; byte-identical at scripts/regenerate.py
 scripts/verify_manifest.py	Rendering and verification	Approved evaluation package; byte-identical at scripts/verify_manifest.py
