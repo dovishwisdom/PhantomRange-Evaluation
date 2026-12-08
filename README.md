@@ -1,6 +1,6 @@
 # PhantomRange evaluation
 
-This repository contains the experimental artifacts for *PhantomRange: Symmetric Assignment Ambiguity for Encrypted Range Queries*. The study compares Real-only and PhantomRange dyadic indexes on paired synthetic instances, measuring query correctness, assignment uncertainty, Setup and mirror-sampling time, storage and local query costs.
+This repository contains the experimental artifacts for *PhantomRange: Record-to-Atom Assignment Ambiguity in Encrypted Range Queries*. The study compares Real-only and PhantomRange dyadic indexes on paired synthetic instances, measuring query correctness, assignment uncertainty, Setup and mirror-sampling time, storage and local query costs.
 
 **Level A** regenerates Figure 3, Tables 1–4 and Supplementary Table S1 from the packaged derived observations. From the repository root, with Python 3.12 in a virtual environment, run:
 
@@ -16,4 +16,4 @@ Choose a new output directory. The output contains the figure PNG and its measur
 
 The original jobs ran on Windows 11 with Python 3.12.0, an Intel Core i9-10900F and 32 GB of RAM. The ledger retains all 105 scheduled jobs, including five timeouts, one error and one infeasible histogram. The 98 completed jobs yielded 10,992 recorded query/replay rows. Interpret comparisons at the level of a seed pair within each parameter cell. The local AES-GCM measurements cover 32 and 128 records. Network latency was outside their scope, and the identity of the worker behind the polled process RSS could not be confirmed. [Data provenance and limitations](DATA_PROVENANCE.md)
 
-The [file inventory](FILES.tsv) lists each path, its role and its origin. The [SHA-256 manifest](MANIFEST.sha256) identifies the distributed bytes. [Release readiness](RELEASE_READINESS.md)
+The [file inventory](FILES.tsv) lists each path, its role and its origin. The [SHA-256 manifest](MANIFEST.sha256) identifies the distributed bytes. [MIT License](LICENSE) · [Release readiness](RELEASE_READINESS.md)

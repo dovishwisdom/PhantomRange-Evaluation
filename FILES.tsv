@@ -3,6 +3,7 @@ path	role	provenance
 .gitignore	Package documentation or configuration	Prepared for the standalone repository
 DATA_PROVENANCE.md	Package documentation or configuration	Prepared for the standalone repository
 FILES.tsv	Package documentation or configuration	Standalone file inventory
+LICENSE	Repository license	MIT License
 MANIFEST.sha256	Package documentation or configuration	SHA-256 for every other distributed path
 RAW_REANALYSIS.md	Package documentation or configuration	Prepared for the standalone repository
 README.md	Package documentation or configuration	Prepared for the standalone repository

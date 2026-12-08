@@ -1,6 +1,6 @@
 # Original Windows record reanalysis (Level B)
 
-Level A reproduces the six published exhibits from the derived data distributed with this repository. Level B starts with the individual recorded experiments. Its Python code, configurations, original source verification fixtures and member inventory are included here. The checkout includes the four byte-preserved Windows archives and their [SHA-256 checksums](original-zips/SHA256SUMS) in [original-zips/](original-zips/). During manuscript review, authorized readers can obtain them by cloning this private repository.
+Level A reproduces the six published exhibits from the derived data distributed with this repository. Level B starts with the individual recorded experiments. Its Python code, configurations, original source verification fixtures and member inventory are included here. The checkout includes the four byte-preserved Windows archives and their [SHA-256 checksums](original-zips/SHA256SUMS) in [original-zips/](original-zips/).
 
 | Cohort | Required filename | File members | Expected SHA-256 of the original ZIP |
 |---|---|---:|---|
@@ -17,7 +17,7 @@ From the repository root, run `python -B scripts/verify_manifest.py`. For an arc
 python -I -B raw/reanalyze.py --archives original-zips --output ../raw-reanalysis
 ```
 
-On Windows PowerShell, substitute `py -3.12` for `python`. During private review, keep extracted files and local outputs within the authorized review environment. The extracted files, execution logs and derived validation reports can contain machine-identifying metadata.
+On Windows PowerShell, substitute `py -3.12` for `python`. The extracted files, execution logs and derived validation reports can contain machine-identifying metadata.
 
 1. The wrapper verifies the ZIP hashes and CRCs. In the fresh extraction it compares all 587 member names, byte lengths and SHA-256 values with the [archive inventory](raw/archive-inventory.json). Windows separators are normalized for extraction paths.
 2. The audit checks the original and resolved configurations, execution plans, seeds, per-job checkpoints, stdout/stderr logs, query records and recorded regression results. It preserves the outcome of each scheduled job, including the five timeouts, the checkpoint error and the infeasible case.
@@ -30,4 +30,4 @@ On Windows PowerShell, substitute `py -3.12` for `python`. During private review
 
 The independent private review used separately retained originals. A subsequent run used author-supplied originals and a fresh checkout of `154d1d047896c582fd2c6124838af21509e955b2` with Python 3.12.14. The command exited 0. It verified all four ZIP hashes and CRCs, all 587 file members and 10,992 query/replay rows. The ledger contained 98 completed jobs, five timeouts, one error and one infeasible job. All nine derived CSVs matched `data/` byte for byte. Both S1 outputs matched their published hashes, including the TeX file before line-ending normalization.
 
-The private review covered archived metadata and file contents. The author permitted the Windows profile paths in the originals. Public distribution and licensing still require a separate decision. [Release readiness](RELEASE_READINESS.md)
+The private review covered archived metadata and file contents. The author permitted the Windows profile paths in the originals. [Release readiness](RELEASE_READINESS.md)

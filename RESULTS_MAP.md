@@ -1,6 +1,6 @@
 # Evaluation results and their inputs
 
-Figure 3 and Tables 1–4 appear in Section VIII of *PhantomRange: Symmetric Assignment Ambiguity for Encrypted Range Queries*. Table S1 is the supplementary table. All input CSVs below are distributed in [data/](data/). Run the commands in [REPRODUCE.md](REPRODUCE.md) to generate the output paths listed here in a new directory.
+Figure 3 and Tables 1–4 appear in Section VIII of *PhantomRange: Record-to-Atom Assignment Ambiguity in Encrypted Range Queries*. Table S1 is the supplementary table. All input CSVs below are distributed in [data/](data/). Run the commands in [REPRODUCE.md](REPRODUCE.md) to generate the output paths listed here in a new directory.
 
 | Exhibit | Rows and calculation | Generated files |
 |---|---|---|
