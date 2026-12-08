@@ -8,6 +8,4 @@ The release candidate consists of the tree identified by its preparation commit 
 | Level B code and provenance fixtures | The package includes the original analysis entry points and the data-free source and regression inputs required for their integrity checks. | Review rights for the individual source snapshots and fixtures. Source history, the manuscript and research correspondence are outside the candidate. |
 | Four original evidence archives | Author-supplied originals reproduced the nine CSVs and both S1 outputs. A content and metadata review found the authorized Windows profile paths in 11 files and identified no additional sensitive material or redistribution notices. The four original ZIPs are included in the [checkout](original-zips/) with their checksums. [Level B instructions](RAW_REANALYSIS.md) | Confirm rights and terms for public distribution of the original ZIPs. |
 
-Review the author and committer contact information in the existing Git history before authorizing public access.
-
 After an authorized public transition, test an unauthenticated checkout of the approved version, verify the manifest, and reproduce Levels A and B using the included ZIPs. Record the version and results before updating the paper to say that the artifacts are publicly available.
